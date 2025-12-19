@@ -40,13 +40,13 @@ PathFinder GPS is a Minecraft plugin that allows players to create custom destin
 
 ##  Useful Links
 
-- [[Installation Guide](https://claude.ai/wiki/Installation)](../../wiki/Installation)
-- [[Tutorial: Create Your First Route](https://claude.ai/wiki/Creating-Routes)](../../wiki/Creating-Routes)
-- [[Complete Command Reference](https://claude.ai/wiki/Basic-Commands)](../../wiki/Basic-Commands)
+- [Installation Guide](https://github.com/GabichiGG-DEV/PathFinder/wiki/Installation)
+- [Tutorial: Create Your First Route](https://github.com/GabichiGG-DEV/PathFinder/wiki/Creating-Routes)
+- [Complete Command Reference](https://github.com/GabichiGG-DEV/PathFinder/wiki/Basic-Commands)
 
 ##  Support
 
-Need help? Check out our [[Frequently Asked Questions](https://claude.ai/wiki/FAQ)](../../wiki/FAQ) section or use the `/path help` command in-game.
+Need help? Check out our [Frequently Asked Questions](https://github.com/GabichiGG-DEV/PathFinder/wiki/FAQ) section or use the `/path help` command in-game.
 
 ---
 
