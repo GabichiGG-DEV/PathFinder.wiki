@@ -1,27 +1,27 @@
-# 🔗 Integración con Otros Plugins
+# 🔗 Integration with Other Plugins
 
-PathFinder puede integrarse fácilmente con otros plugins de Minecraft usando el placeholder `%player%` y comandos desde consola.
+PathFinder can easily integrate with other Minecraft plugins using the `%player%` placeholder and console commands.
 
-## Placeholder Universal
+## Universal Placeholder
 
-PathFinder soporta el placeholder `%player%` que es reemplazado automáticamente por el nombre del jugador que ejecuta el comando.
+PathFinder supports the `%player%` placeholder which is automatically replaced by the name of the player executing the command.
 
-### Formato Básico
+### Basic Format
 ```
-/path go <destino> [modo] %player% [ruta]
+/path go <destination> [mode] %player% [route]
 ```
 
 ---
 
-## Plugins Compatibles
+## Compatible Plugins
 
 ### DeluxeMenus
 
-Crea menús GUI para navegación rápida.
+Create GUI menus for quick navigation.
 
-**Ejemplo de configuración**:
+**Configuration example**:
 ```yaml
-menu_title: 'Navegación GPS'
+menu_title: 'GPS Navigation'
 size: 27
 items:
   spawn:
@@ -29,25 +29,25 @@ items:
     slot: 11
     display_name: '&a&lSpawn'
     lore:
-      - '&7Click para navegar al spawn'
+      - '&7Click to navigate to spawn'
     left_click_commands:
       - '[console] path go Spawn follow %player%'
   
   shop:
     material: EMERALD
     slot: 13
-    display_name: '&e&lTienda'
+    display_name: '&e&lShop'
     lore:
-      - '&7Click para ir a la tienda'
+      - '&7Click to go to the shop'
     left_click_commands:
-      - '[console] path go TiendaPrincipal mix %player% acceso_principal'
+      - '[console] path go MainShop mix %player% main_access'
   
   arena:
     material: DIAMOND_SWORD
     slot: 15
-    display_name: '&c&lArena PvP'
+    display_name: '&c&lPvP Arena'
     lore:
-      - '&7Click para ir a la arena'
+      - '&7Click to go to the arena'
     left_click_commands:
       - '[console] path go Arena nofollow %player%'
 ```
@@ -56,9 +56,9 @@ items:
 
 ### ChestCommands
 
-Similar a DeluxeMenus, pero más simple.
+Similar to DeluxeMenus, but simpler.
 
-**Ejemplo de configuración**:
+**Configuration example**:
 ```yaml
 menu-settings:
   name: 'GPS Navigator'
@@ -69,16 +69,16 @@ spawn-button:
   COMMAND: 'console: path go Spawn follow %player%'
   NAME: '&aSpawn'
   LORE:
-    - '&7Navega al spawn principal'
+    - '&7Navigate to main spawn'
   POSITION-X: 2
   POSITION-Y: 2
 
 shop-button:
   ID: emerald
-  COMMAND: 'console: path go TiendaPrincipal mix %player%'
-  NAME: '&eTienda'
+  COMMAND: 'console: path go MainShop mix %player%'
+  NAME: '&eShop'
   LORE:
-    - '&7Visita la tienda del servidor'
+    - '&7Visit the server shop'
   POSITION-X: 4
   POSITION-Y: 2
 ```
@@ -87,52 +87,52 @@ shop-button:
 
 ### Citizens (NPCs)
 
-Crea NPCs que inicien navegación al hacer click.
+Create NPCs that start navigation when clicked.
 
-**Comandos básicos**:
+**Basic commands**:
 ```
-/npc create GuiaSpawn
+/npc create SpawnGuide
 /npc select
 /trait commandtrait
 /npc command add path go Spawn follow %player%
 ```
 
-**Para múltiples destinos**:
+**For multiple destinations**:
 ```
-/npc create Guia
+/npc create Guide
 /npc command add path go Spawn follow %player% -p 1
-/npc command add path go Tienda follow %player% -p 2
+/npc command add path go Shop follow %player% -p 2
 /npc command add path go Arena follow %player% -p 3
 ```
 
-**Con menú interactivo**:
+**With interactive menu**:
 ```yaml
-# Usando Citizens + DeluxeMenus
-/npc command add dmenu open navegacion %player%
+# Using Citizens + DeluxeMenus
+/npc command add dmenu open navigation %player%
 ```
 
 ---
 
 ### CommandPanels
 
-Crea paneles de comandos con botones.
+Create command panels with buttons.
 
-**Ejemplo**:
+**Example**:
 ```yaml
-navegacion:
-  panel-name: '&6Panel de Navegación'
+navigation:
+  panel-name: '&6Navigation Panel'
   rows: 3
   commands:
     spawn:
       material: COMPASS
-      name: '&aIr al Spawn'
+      name: '&aGo to Spawn'
       command: 'cpc path go Spawn follow %player%'
       slot: 11
     
-    tienda:
+    shop:
       material: EMERALD
-      name: '&eIr a la Tienda'
-      command: 'cpc path go TiendaPrincipal mix %player%'
+      name: '&eGo to Shop'
+      command: 'cpc path go MainShop mix %player%'
       slot: 13
 ```
 
@@ -140,32 +140,32 @@ navegacion:
 
 ### MyCommand
 
-Crea comandos personalizados que ejecutan PathFinder.
+Create custom commands that execute PathFinder.
 
-**Ejemplo**:
+**Example**:
 ```yaml
-# /micomando spawn
+# /mycommand spawn
 commands:
   spawn:
     type: RUN_CONSOLE
     command: 
       - 'path go Spawn follow %player%'
     
-  tienda:
+  shop:
     type: RUN_CONSOLE
     command:
-      - 'path go TiendaPrincipal mix %player% desde_spawn'
+      - 'path go MainShop mix %player% from_spawn'
 ```
 
 ---
 
 ### CommandSigns
 
-Crea letreros que ejecutan comandos.
+Create signs that execute commands.
 
-**Pasos**:
-1. Coloca un letrero
-2. Escribe en las líneas:
+**Steps**:
+1. Place a sign
+2. Write on the lines:
 ```
 [Command]
 path go Spawn
@@ -176,13 +176,13 @@ follow %player%
 
 ### BossShopPro
 
-Integra navegación en tiendas GUI.
+Integrate navigation into GUI shops.
 
-**Ejemplo**:
+**Example**:
 ```yaml
 shop:
   - 'type:command'
-  - 'name:&aNavegar al Spawn'
+  - 'name:&aNavigate to Spawn'
   - 'item:compass'
   - 'command:[console]path go Spawn follow %player%'
   - 'slot:10'
@@ -192,9 +192,9 @@ shop:
 
 ### Quests / BetonQuest
 
-Usa PathFinder para guiar en misiones.
+Use PathFinder to guide in quests.
 
-**BetonQuest ejemplo**:
+**BetonQuest example**:
 ```yaml
 events:
   navigate_to_dungeon: 'command path go Dungeon follow %player%'
@@ -205,11 +205,11 @@ conversations:
     first: 'start'
     NPC_options:
       start:
-        text: '¿Necesitas ir a la mazmorra?'
+        text: 'Do you need to go to the dungeon?'
         pointer: 'yes,no'
     player_options:
       yes:
-        text: 'Sí, por favor guíame'
+        text: 'Yes, please guide me'
         event: 'navigate_to_dungeon'
 ```
 
@@ -217,9 +217,9 @@ conversations:
 
 ### PlaceholderAPI (PAPI)
 
-**Nota**: PathFinder actualmente no ofrece placeholders propios de PAPI, pero puede usar placeholders de PAPI en nombres de destinos y mensajes.
+**Note**: PathFinder currently doesn't offer its own PAPI placeholders, but can use PAPI placeholders in destination names and messages.
 
-**Ejemplo futuro**:
+**Future example**:
 ```
 %pathfinder_nearest_destination%
 %pathfinder_destination_count%
@@ -228,127 +228,127 @@ conversations:
 
 ---
 
-## Ejemplos de Integración Avanzada
+## Advanced Integration Examples
 
-### Sistema de Misiones Completo
+### Complete Quest System
 
-Combina Citizens + DeluxeMenus + PathFinder:
+Combine Citizens + DeluxeMenus + PathFinder:
 
-**1. NPC que abre menú**:
+**1. NPC that opens menu**:
 ```
-/npc create Guia
-/npc command add dmenu open misiones %player%
+/npc create Guide
+/npc command add dmenu open quests %player%
 ```
 
-**2. Menú de misiones (DeluxeMenus)**:
+**2. Quest menu (DeluxeMenus)**:
 ```yaml
-misiones:
-  menu_title: 'Misiones Disponibles'
+quests:
+  menu_title: 'Available Quests'
   size: 27
   items:
-    mision1:
+    quest1:
       material: BOOK
       slot: 11
-      display_name: '&6La Búsqueda del Tesoro'
+      display_name: '&6The Treasure Hunt'
       lore:
-        - '&7Ve a la cueva misteriosa'
+        - '&7Go to the mysterious cave'
         - ''
-        - '&eClick para navegar'
+        - '&eClick to navigate'
       left_click_commands:
-        - '[console] path go CuevaMisteriosa follow %player% ruta_segura'
-        - '[message] &aRuta activada! Sigue las partículas'
+        - '[console] path go MysteriousCave follow %player% safe_route'
+        - '[message] &aRoute activated! Follow the particles'
 ```
 
 ---
 
-### Sistema de Transporte Público
+### Public Transport System
 
-**1. Letreros en paradas de "autobús"**:
+**1. Signs at "bus" stops**:
 ```
 [Command]
 path go Plaza
 mix %player%
-ruta_bus
+bus_route
 ```
 
-**2. NPCs conductores**:
+**2. Driver NPCs**:
 ```
-/npc create Conductor_Plaza
-/npc command add path go Plaza mix %player% ruta_bus
+/npc create Plaza_Driver
+/npc command add path go Plaza mix %player% bus_route
 ```
 
 ---
 
-### Tutorial para Nuevos Jugadores
+### Tutorial for New Players
 
-**Con Citizens + Script**:
+**With Citizens + Script**:
 ```yaml
-# Script del NPC tutorial
+# Tutorial NPC script
 npc_tutorial:
   interact:
-    - 'npcsay ¡Bienvenido! Te mostraré el servidor'
+    - 'npcsay Welcome! I'll show you the server'
     - 'wait 2'
-    - 'npcsay Primero, vamos al spawn principal'
+    - 'npcsay First, let's go to the main spawn'
     - 'execute path go Spawn follow %player%'
     - 'wait 30'
-    - 'npcsay Ahora, visitemos la tienda'
-    - 'execute path go Tienda follow %player%'
+    - 'npcsay Now, let's visit the shop'
+    - 'execute path go Shop follow %player%'
 ```
 
 ---
 
-### Sistema de Teletransporte con Cooldown
+### Teleport System with Cooldown
 
-**Con EssentialsX + PathFinder**:
+**With EssentialsX + PathFinder**:
 ```yaml
-# Comando personalizado
-/comando spawn
-  - Si tiene cooldown: path go Spawn follow %player%
-  - Si no: tp spawn
+# Custom command
+/command spawn
+  - If on cooldown: path go Spawn follow %player%
+  - If not: tp spawn
 ```
 
 ---
 
-## Comandos desde Consola
+## Console Commands
 
-Todos los comandos de PathFinder pueden ejecutarse desde la consola del servidor o desde otros plugins.
+All PathFinder commands can be executed from the server console or from other plugins.
 
-### Sintaxis
+### Syntax
 ```
-path go <destino> [modo] <jugador> [ruta]
+path go <destination> [mode] <player> [route]
 ```
 
-### Ejemplos
+### Examples
 ```bash
-# Desde consola
+# From console
 path go Spawn follow Steve
-path go Arena mix Alex ruta_norte
-path go Tienda nofollow Bob
+path go Arena mix Alex north_route
+path go Shop nofollow Bob
 
-# Desde scripts
+# From scripts
 screen -S minecraft -p 0 -X stuff "path go Spawn follow %player%^M"
 ```
 
 ---
 
-## Variables de Entorno
+## Environment Variables
 
-Algunos plugins de gestión de servidores pueden usar variables:
+Some server management plugins can use variables:
 
 ```bash
-# Ejemplo con AMP
+# Example with AMP
 path go Spawn follow ${PLAYER_NAME}
 
-# Ejemplo con Pterodactyl
+# Example with Pterodactyl
 path go Spawn follow {{SERVER_PLAYER}}
 ```
 
 ---
 
-## Integración con Discord
+## Discord Integration
 
 ### DiscordSRV
-Ejecuta comandos de PathFinder desde Discord:
+Execute PathFinder commands from Discord:
 
 ```yaml
 # DiscordSRV config
@@ -358,23 +358,23 @@ commands:
     permission: 'pathfinder.use'
 ```
 
-**Uso en Discord**:
+**Usage in Discord**:
 ```
 !navigate Spawn Steve
 ```
 
 ---
 
-## Integración con Web
+## Web Integration
 
 ### WebConsole / Rcon
-Ejecuta PathFinder desde páginas web:
+Execute PathFinder from web pages:
 
 ```javascript
-// Ejemplo con WebSocket
+// Example with WebSocket
 ws.send('path go Spawn follow ' + playerName);
 
-// Ejemplo con API REST
+// Example with REST API
 fetch('/api/command', {
   method: 'POST',
   body: JSON.stringify({
@@ -385,19 +385,19 @@ fetch('/api/command', {
 
 ---
 
-## API para Desarrolladores
+## API for Developers
 
-Si estás desarrollando un plugin, puedes ejecutar comandos de PathFinder programáticamente:
+If you're developing a plugin, you can execute PathFinder commands programmatically:
 
 ```java
-// Como jugador
+// As player
 player.performCommand("path go Spawn follow");
 
-// Como consola
+// As console
 Bukkit.dispatchCommand(Bukkit.getConsoleSender(), 
     "path go Spawn follow " + player.getName());
 
-// Con permisos específicos
+// With specific permissions
 if (player.hasPermission("pathfinder.use")) {
     Bukkit.dispatchCommand(player, "path go Spawn");
 }
@@ -405,54 +405,54 @@ if (player.hasPermission("pathfinder.use")) {
 
 ---
 
-## Mejores Prácticas
+## Best Practices
 
-### 1. Usa Consola para Comandos Automatizados
+### 1. Use Console for Automated Commands
 ```
 [console] path go Spawn follow %player%
 ```
-Más confiable que hacer que el jugador ejecute el comando.
+More reliable than having the player execute the command.
 
-### 2. Especifica Rutas Cuando Sea Importante
+### 2. Specify Routes When Important
 ```
-path go Tienda mix %player% desde_spawn
+path go Shop mix %player% from_spawn
 ```
-Garantiza que se use la ruta correcta.
+Guarantees the correct route is used.
 
-### 3. Combina con Mensajes
+### 3. Combine with Messages
 ```yaml
 commands:
   - '[console] path go Spawn follow %player%'
-  - '[message] &aNavegación activada! Sigue las partículas doradas'
+  - '[message] &aNavigation activated! Follow the golden particles'
 ```
 
-### 4. Verifica Permisos
+### 4. Check Permissions
 ```yaml
 requirements:
   permission: 'pathfinder.use'
 deny_commands:
-  - '[message] &cNo tienes permiso para navegar'
+  - '[message] &cYou don't have permission to navigate'
 ```
 
 ---
 
-## Solución de Problemas
+## Troubleshooting
 
-### %player% no funciona
-- Verifica la sintaxis del plugin que estás usando
-- Algunos plugins usan `{player}` o `$player` en lugar de `%player%`
-- Ejecuta como consola: `[console]` en lugar de `[player]`
+### %player% doesn't work
+- Check the syntax of the plugin you're using
+- Some plugins use `{player}` or `$player` instead of `%player%`
+- Execute as console: `[console]` instead of `[player]`
 
-### El comando no se ejecuta
-- Confirma que PathFinder está cargado: `/plugins`
-- Verifica permisos del jugador
-- Prueba el comando manualmente primero
+### Command doesn't execute
+- Confirm PathFinder is loaded: `/plugins`
+- Verify player permissions
+- Test the command manually first
 
-### Conflictos entre plugins
-- Revisa prioridad de ejecución de comandos
-- Usa alias: `/pf` o `/pathfinder` en lugar de `/path`
-- Verifica logs del servidor para errores
+### Conflicts between plugins
+- Check command execution priority
+- Use aliases: `/pf` or `/pathfinder` instead of `/path`
+- Check server logs for errors
 
 ---
 
-**Siguiente**: [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
+**Next**: [FAQ](https://github.com/GabichiGG-DEV/PathFinder/wiki/FAQ)
