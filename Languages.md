@@ -1,178 +1,178 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🌐 Idiomas</h1>
-<p>PathFinder soporta múltiples idiomas y permite crear traducciones personalizadas gracias a su sistema de archivos de idioma.</p>
-<h2>Idiomas Incluidos</h2>
-<p>PathFinder viene con 5 idiomas preinstalados:</p>
+<!--StartFragment--><html><head></head><body><h1>🌐 Languages</h1>
+<p>PathFinder supports multiple languages and allows you to create custom translations thanks to its language file system.</p>
+<h2>Included Languages</h2>
+<p>PathFinder comes with 5 pre-installed languages:</p>
 
-Código | Idioma | Archivo
+Code | Language | File
 -- | -- | --
-en | English (Inglés) | en.yml
+en | English | en.yml
 es | Español | es.yml
-pt | Português (Portugués) | pt.yml
-fr | Français (Francés) | fr.yml
+pt | Português | pt.yml
+fr | Français | fr.yml
 it | Italiano | it.yml
 
 
-<p><strong>Formatos especiales</strong>:</p>
+<p><strong>Special formats</strong>:</p>
 <ul>
-<li><code>&amp;l</code> - Negrita</li>
-<li><code>&amp;m</code> - Tachado</li>
-<li><code>&amp;n</code> - Subrayado</li>
-<li><code>&amp;o</code> - Cursiva</li>
+<li><code>&amp;l</code> - Bold</li>
+<li><code>&amp;m</code> - Strikethrough</li>
+<li><code>&amp;n</code> - Underline</li>
+<li><code>&amp;o</code> - Italic</li>
 <li><code>&amp;r</code> - Reset</li>
 </ul>
-<h2>Ejemplos de Personalización</h2>
-<h3>Estilo Minimalista</h3>
+<h2>Customization Examples</h2>
+<h3>Minimalist Style</h3>
 <pre><code class="language-yaml">messages:
   prefix: "&amp;7» "
-  destination_created: "&amp;a{destination} creado"
-  route_saved: "&amp;a{route} guardada"
+  destination_created: "&amp;a{destination} created"
+  route_saved: "&amp;a{route} saved"
   navigation_started: "&amp;7→ {destination}"
 </code></pre>
-<h3>Estilo Detallado</h3>
+<h3>Detailed Style</h3>
 <pre><code class="language-yaml">messages:
   prefix: "&amp;8[&amp;b⚡ &amp;6PathFinder GPS &amp;b⚡&amp;8] &amp;f"
-  destination_created: "&amp;a✔ &amp;fDestino &amp;e{destination} &amp;fha sido creado con éxito en &amp;e{world}"
-  route_saved: "&amp;a✔ &amp;fRuta &amp;e{route} &amp;fguardada para el destino &amp;e{destination}"
-  navigation_started: "&amp;b➜ &amp;fIniciando navegación hacia &amp;e{destination}&amp;f. ¡Sigue las partículas!"
+  destination_created: "&amp;a✔ &amp;fDestination &amp;e{destination} &amp;fhas been created successfully in &amp;e{world}"
+  route_saved: "&amp;a✔ &amp;fRoute &amp;e{route} &amp;fsaved for destination &amp;e{destination}"
+  navigation_started: "&amp;b➜ &amp;fStarting navigation to &amp;e{destination}&amp;f. Follow the particles!"
 </code></pre>
-<h3>Estilo RPG</h3>
+<h3>RPG Style</h3>
 <pre><code class="language-yaml">messages:
   prefix: "&amp;8[&amp;6⚔ &amp;eQuest GPS &amp;6⚔&amp;8] &amp;7"
-  destination_created: "&amp;a⭐ Nuevo punto de interés: &amp;e{destination} &amp;aagregado al mapa"
-  route_saved: "&amp;a📜 Camino '{route}' registrado en tu diario de viaje"
-  navigation_started: "&amp;b🧭 Siguiendo el camino hacia &amp;e{destination}"
+  destination_created: "&amp;a⭐ New point of interest: &amp;e{destination} &amp;aadded to the map"
+  route_saved: "&amp;a📜 Path '{route}' recorded in your travel journal"
+  navigation_started: "&amp;b🧭 Following the path to &amp;e{destination}"
 </code></pre>
-<h2>Mensajes Multilingües</h2>
-<h3>Ejemplo: Servidor Internacional</h3>
-<p>Puedes crear diferentes archivos para cada región:</p>
+<h2>Multilingual Messages</h2>
+<h3>Example: International Server</h3>
+<p>You can create different files for each region:</p>
 <pre><code>languages/
-├── en_us.yml  (Inglés Estados Unidos)
-├── en_uk.yml  (Inglés Reino Unido)
-├── es_es.yml  (Español España)
-├── es_mx.yml  (Español México)
-├── pt_br.yml  (Portugués Brasil)
-└── pt_pt.yml  (Portugués Portugal)
+├── en_us.yml  (English United States)
+├── en_uk.yml  (English United Kingdom)
+├── es_es.yml  (Spanish Spain)
+├── es_mx.yml  (Spanish Mexico)
+├── pt_br.yml  (Portuguese Brazil)
+└── pt_pt.yml  (Portuguese Portugal)
 </code></pre>
-<p>Luego deja que los jugadores elijan su preferencia.</p>
-<h2>Validación de Archivos YAML</h2>
-<h3>Herramientas Online</h3>
-<p>Para verificar que tu archivo YAML sea válido:</p>
+<p>Then let players choose their preference.</p>
+<h2>YAML File Validation</h2>
+<h3>Online Tools</h3>
+<p>To verify your YAML file is valid:</p>
 <ul>
 <li><a href="http://www.yamllint.com/">YAML Lint</a></li>
 <li><a href="https://codebeautify.org/yaml-validator">YAML Validator</a></li>
 </ul>
-<h3>Errores Comunes</h3>
-<p>❌ <strong>Incorrecto</strong> (tabulaciones):</p>
+<h3>Common Errors</h3>
+<p>❌ <strong>Incorrect</strong> (tabs):</p>
 <pre><code class="language-yaml">messages:
-	prefix: "valor"
+	prefix: "value"
 </code></pre>
-<p>✅ <strong>Correcto</strong> (2 espacios):</p>
+<p>✅ <strong>Correct</strong> (2 spaces):</p>
 <pre><code class="language-yaml">messages:
-  prefix: "valor"
+  prefix: "value"
 </code></pre>
-<p>❌ <strong>Incorrecto</strong> (sin comillas en valores especiales):</p>
-<pre><code class="language-yaml">message: &amp;aHola: mundo
+<p>❌ <strong>Incorrect</strong> (no quotes on special values):</p>
+<pre><code class="language-yaml">message: &amp;aHello: world
 </code></pre>
-<p>✅ <strong>Correcto</strong>:</p>
-<pre><code class="language-yaml">message: "&amp;aHola: mundo"
+<p>✅ <strong>Correct</strong>:</p>
+<pre><code class="language-yaml">message: "&amp;aHello: world"
 </code></pre>
-<h2>Contribuir Traducciones</h2>
-<p>Si has creado una traducción de calidad y quieres compartirla:</p>
+<h2>Contributing Translations</h2>
+<p>If you've created a quality translation and want to share it:</p>
 <ol>
-<li>Verifica que todos los mensajes estén traducidos</li>
-<li>Prueba el archivo en un servidor</li>
-<li>Compártelo con la comunidad de PathFinder</li>
+<li>Verify all messages are translated</li>
+<li>Test the file on a server</li>
+<li>Share it with the PathFinder community</li>
 </ol>
-<h3>Checklist de Traducción</h3>
+<h3>Translation Checklist</h3>
 <ul>
-<li>[ ] Todos los mensajes traducidos</li>
-<li>[ ] Placeholders preservados</li>
-<li>[ ] Códigos de color funcionando</li>
-<li>[ ] Probado en servidor</li>
-<li>[ ] Sin errores YAML</li>
-<li>[ ] Gramática correcta</li>
+<li>[ ] All messages translated</li>
+<li>[ ] Placeholders preserved</li>
+<li>[ ] Color codes working</li>
+<li>[ ] Tested on server</li>
+<li>[ ] No YAML errors</li>
+<li>[ ] Correct grammar</li>
 </ul>
-<h2>Comandos Relacionados</h2>
-<pre><code>/path lang &lt;idioma&gt;        # Cambiar idioma
-/path language &lt;idioma&gt;    # Alias
-/path reload               # Recargar archivos de idioma
+<h2>Related Commands</h2>
+<pre><code>/path lang &lt;language&gt;        # Change language
+/path language &lt;language&gt;    # Alias
+/path reload                 # Reload language files
 </code></pre>
-<h2>Solución de Problemas</h2>
-<h3>El idioma no cambia</h3>
+<h2>Troubleshooting</h2>
+<h3>Language doesn't change</h3>
 <ol>
-<li>Verifica que el archivo existe en <code>languages/</code></li>
-<li>Confirma el nombre correcto (sin <code>.yml</code> en el comando)</li>
-<li>Usa <code>/path reload</code></li>
-<li>Revisa los logs del servidor</li>
+<li>Verify the file exists in <code>languages/</code></li>
+<li>Confirm correct name (without <code>.yml</code> in command)</li>
+<li>Use <code>/path reload</code></li>
+<li>Check server logs</li>
 </ol>
-<h3>Caracteres extraños</h3>
+<h3>Strange characters</h3>
 <ul>
-<li>Asegúrate de guardar el archivo en <strong>UTF-8</strong></li>
-<li>Usa comillas para caracteres especiales: <code>"Olá, mundo!"</code></li>
+<li>Make sure to save the file in <strong>UTF-8</strong></li>
+<li>Use quotes for special characters: <code>"Hello, world!"</code></li>
 </ul>
-<h3>El plugin no carga después de editar</h3>
+<h3>Plugin doesn't load after editing</h3>
 <ul>
-<li>Valida tu YAML en línea</li>
-<li>Verifica la indentación (usa espacios, no tabulaciones)</li>
-<li>Revisa los logs para mensajes de error específicos</li>
-<li>Restaura el archivo original si es necesario</li>
+<li>Validate your YAML online</li>
+<li>Check indentation (use spaces, not tabs)</li>
+<li>Review logs for specific error messages</li>
+<li>Restore original file if necessary</li>
 </ul>
 <hr>
-<p><strong>Siguiente</strong>: <a href="https://claude.ai/chat/Permissions">Permisos</a></p></body></html><!--EndFragment-->
+<p><strong>Next</strong>: <a href="https://github.com/GabichiGG-DEV/PathFinder/wiki/Permissions">Permissions</a></p></body></html><!--EndFragment-->
 </body>
-</html># 🌐 Idiomas
+</html># 🌐 Languages
 
-PathFinder soporta múltiples idiomas y permite crear traducciones personalizadas gracias a su sistema de archivos de idioma.
+PathFinder supports multiple languages and allows you to create custom translations thanks to its language file system.
 
-## Idiomas Incluidos
+## Included Languages
 
-PathFinder viene con 5 idiomas preinstalados:
+PathFinder comes with 5 pre-installed languages:
 
-| Código | Idioma | Archivo |
-|--------|--------|---------|
-| `en` | English (Inglés) | `en.yml` |
+| Code | Language | File |
+|------|----------|------|
+| `en` | English | `en.yml` |
 | `es` | Español | `es.yml` |
-| `pt` | Português (Portugués) | `pt.yml` |
-| `fr` | Français (Francés) | `fr.yml` |
+| `pt` | Português | `pt.yml` |
+| `fr` | Français | `fr.yml` |
 | `it` | Italiano | `it.yml` |
 
-## Cambiar Idioma
+## Change Language
 
-### Método 1: Comando en el Juego
+### Method 1: In-Game Command
 
 ```
-/path lang <idioma>
-/path language <idioma>
+/path lang <language>
+/path language <language>
 ```
 
-**Ejemplos**:
+**Examples**:
 ```
-/path lang es          # Cambiar a español
-/path language en      # Cambiar a inglés
-/path lang pt          # Cambiar a portugués
+/path lang en          # Change to English
+/path language es      # Change to Spanish
+/path lang pt          # Change to Portuguese
 ```
 
-**Permiso requerido**: `pathfinder.admin`
+**Required permission**: `pathfinder.admin`
 
-### Método 2: Configuración Permanente
+### Method 2: Permanent Configuration
 
-Edita `config.yml`:
+Edit `config.yml`:
 
 ```yaml
 # Default language (must match a file in languages folder)
-default_language: "es"
+default_language: "en"
 ```
 
-Luego recarga:
+Then reload:
 ```
 /path reload
 ```
 
-## Ubicación de Archivos
+## File Location
 
-Los archivos de idioma se encuentran en:
+Language files are located in:
 ```
 plugins/PathFinder/languages/
 ├── en.yml
@@ -182,235 +182,235 @@ plugins/PathFinder/languages/
 └── it.yml
 ```
 
-## Crear Idioma Personalizado
+## Create Custom Language
 
-### Paso 1: Copiar Archivo Base
+### Step 1: Copy Base File
 
-1. Navega a `plugins/PathFinder/languages/`
-2. Copia cualquier archivo existente (ej: `en.yml`)
-3. Renómbralo (ej: `custom.yml`, `de.yml`, `ru.yml`)
+1. Navigate to `plugins/PathFinder/languages/`
+2. Copy any existing file (e.g., `en.yml`)
+3. Rename it (e.g., `custom.yml`, `de.yml`, `ru.yml`)
 
-### Paso 2: Editar Traducciones
+### Step 2: Edit Translations
 
-Abre el archivo con un editor de texto y modifica los mensajes:
+Open the file with a text editor and modify the messages:
 
 ```yaml
-# Ejemplo de estructura
+# Example structure
 messages:
   prefix: "&8[&6PathFinder&8] &7"
-  destination_created: "&aTu mensaje personalizado"
-  no_permission: "&cTu mensaje de error"
+  destination_created: "&aYour custom message"
+  no_permission: "&cYour error message"
 ```
 
-**⚠️ Importante**:
-- Mantén el formato YAML correcto
-- Respeta la indentación (2 espacios)
-- Conserva los placeholders como `{destination}`, `{player}`, etc.
+**⚠️ Important**:
+- Maintain correct YAML format
+- Respect indentation (2 spaces)
+- Keep placeholders like `{destination}`, `{player}`, etc.
 
-### Paso 3: Activar el Nuevo Idioma
+### Step 3: Activate the New Language
 
-**Opción A: Con reload**
+**Option A: With reload**
 ```
 /path reload
 /path lang custom
 ```
 
-**Opción B: Desde config.yml**
+**Option B: From config.yml**
 ```yaml
 default_language: "custom"
 ```
 
-## Estructura de Archivo de Idioma
+## Language File Structure
 
-### Ejemplo Básico
+### Basic Example
 
 ```yaml
 messages:
-  # Prefijo general
+  # General prefix
   prefix: "&8[&6PathFinder&8] &7"
   
-  # Mensajes de éxito
-  destination_created: "&aDestino '{destination}' creado exitosamente"
-  route_saved: "&aRuta '{route}' guardada para {destination}"
+  # Success messages
+  destination_created: "&aDestination '{destination}' created successfully"
+  route_saved: "&aRoute '{route}' saved for {destination}"
   
-  # Mensajes de error
-  no_permission: "&cNo tienes permiso para usar este comando"
-  destination_not_found: "&cDestino '{destination}' no encontrado"
+  # Error messages
+  no_permission: "&cYou don't have permission to use this command"
+  destination_not_found: "&cDestination '{destination}' not found"
   
-  # Mensajes informativos
-  waypoint_added: "&eWaypoint añadido. Total: {count}/{max}"
-  navigation_started: "&aNavegación iniciada hacia {destination}"
+  # Informational messages
+  waypoint_added: "&eWaypoint added. Total: {count}/{max}"
+  navigation_started: "&aNavigation started to {destination}"
 ```
 
-### Placeholders Comunes
+### Common Placeholders
 
-Los siguientes placeholders son reemplazados automáticamente:
+The following placeholders are automatically replaced:
 
-| Placeholder | Descripción |
+| Placeholder | Description |
 |-------------|-------------|
-| `{destination}` | Nombre del destino |
-| `{route}` | Nombre de la ruta |
-| `{player}` | Nombre del jugador |
-| `{count}` | Contador actual |
-| `{max}` | Valor máximo |
-| `{x}` `{y}` `{z}` | Coordenadas |
-| `{world}` | Nombre del mundo |
+| `{destination}` | Destination name |
+| `{route}` | Route name |
+| `{player}` | Player name |
+| `{count}` | Current counter |
+| `{max}` | Maximum value |
+| `{x}` `{y}` `{z}` | Coordinates |
+| `{world}` | World name |
 
-### Códigos de Color
+### Color Codes
 
-PathFinder usa códigos de color de Minecraft:
+PathFinder uses Minecraft color codes:
 
-| Código | Color |
-|--------|-------|
-| `&0` | Negro |
-| `&1` | Azul oscuro |
-| `&2` | Verde oscuro |
-| `&3` | Cyan oscuro |
-| `&4` | Rojo oscuro |
-| `&5` | Morado |
-| `&6` | Dorado |
-| `&7` | Gris |
-| `&8` | Gris oscuro |
-| `&9` | Azul |
-| `&a` | Verde |
+| Code | Color |
+|------|-------|
+| `&0` | Black |
+| `&1` | Dark Blue |
+| `&2` | Dark Green |
+| `&3` | Dark Cyan |
+| `&4` | Dark Red |
+| `&5` | Purple |
+| `&6` | Gold |
+| `&7` | Gray |
+| `&8` | Dark Gray |
+| `&9` | Blue |
+| `&a` | Green |
 | `&b` | Cyan |
-| `&c` | Rojo |
-| `&d` | Rosa |
-| `&e` | Amarillo |
-| `&f` | Blanco |
+| `&c` | Red |
+| `&d` | Pink |
+| `&e` | Yellow |
+| `&f` | White |
 
-**Formatos especiales**:
-- `&l` - Negrita
-- `&m` - Tachado
-- `&n` - Subrayado
-- `&o` - Cursiva
+**Special formats**:
+- `&l` - Bold
+- `&m` - Strikethrough
+- `&n` - Underline
+- `&o` - Italic
 - `&r` - Reset
 
-## Ejemplos de Personalización
+## Customization Examples
 
-### Estilo Minimalista
+### Minimalist Style
 
 ```yaml
 messages:
   prefix: "&7» "
-  destination_created: "&a{destination} creado"
-  route_saved: "&a{route} guardada"
+  destination_created: "&a{destination} created"
+  route_saved: "&a{route} saved"
   navigation_started: "&7→ {destination}"
 ```
 
-### Estilo Detallado
+### Detailed Style
 
 ```yaml
 messages:
   prefix: "&8[&b⚡ &6PathFinder GPS &b⚡&8] &f"
-  destination_created: "&a✔ &fDestino &e{destination} &fha sido creado con éxito en &e{world}"
-  route_saved: "&a✔ &fRuta &e{route} &fguardada para el destino &e{destination}"
-  navigation_started: "&b➜ &fIniciando navegación hacia &e{destination}&f. ¡Sigue las partículas!"
+  destination_created: "&a✔ &fDestination &e{destination} &fhas been created successfully in &e{world}"
+  route_saved: "&a✔ &fRoute &e{route} &fsaved for destination &e{destination}"
+  navigation_started: "&b➜ &fStarting navigation to &e{destination}&f. Follow the particles!"
 ```
 
-### Estilo RPG
+### RPG Style
 
 ```yaml
 messages:
   prefix: "&8[&6⚔ &eQuest GPS &6⚔&8] &7"
-  destination_created: "&a⭐ Nuevo punto de interés: &e{destination} &aagregado al mapa"
-  route_saved: "&a📜 Camino '{route}' registrado en tu diario de viaje"
-  navigation_started: "&b🧭 Siguiendo el camino hacia &e{destination}"
+  destination_created: "&a⭐ New point of interest: &e{destination} &aadded to the map"
+  route_saved: "&a📜 Path '{route}' recorded in your travel journal"
+  navigation_started: "&b🧭 Following the path to &e{destination}"
 ```
 
-## Mensajes Multilingües
+## Multilingual Messages
 
-### Ejemplo: Servidor Internacional
+### Example: International Server
 
-Puedes crear diferentes archivos para cada región:
+You can create different files for each region:
 
 ```
 languages/
-├── en_us.yml  (Inglés Estados Unidos)
-├── en_uk.yml  (Inglés Reino Unido)
-├── es_es.yml  (Español España)
-├── es_mx.yml  (Español México)
-├── pt_br.yml  (Portugués Brasil)
-└── pt_pt.yml  (Portugués Portugal)
+├── en_us.yml  (English United States)
+├── en_uk.yml  (English United Kingdom)
+├── es_es.yml  (Spanish Spain)
+├── es_mx.yml  (Spanish Mexico)
+├── pt_br.yml  (Portuguese Brazil)
+└── pt_pt.yml  (Portuguese Portugal)
 ```
 
-Luego deja que los jugadores elijan su preferencia.
+Then let players choose their preference.
 
-## Validación de Archivos YAML
+## YAML File Validation
 
-### Herramientas Online
+### Online Tools
 
-Para verificar que tu archivo YAML sea válido:
-- [[YAML Lint](http://www.yamllint.com/)](http://www.yamllint.com/)
-- [[YAML Validator](https://codebeautify.org/yaml-validator)](https://codebeautify.org/yaml-validator)
+To verify your YAML file is valid:
+- [YAML Lint](http://www.yamllint.com/)
+- [YAML Validator](https://codebeautify.org/yaml-validator)
 
-### Errores Comunes
+### Common Errors
 
-❌ **Incorrecto** (tabulaciones):
+❌ **Incorrect** (tabs):
 ```yaml
 messages:
-	prefix: "valor"
+	prefix: "value"
 ```
 
-✅ **Correcto** (2 espacios):
+✅ **Correct** (2 spaces):
 ```yaml
 messages:
-  prefix: "valor"
+  prefix: "value"
 ```
 
-❌ **Incorrecto** (sin comillas en valores especiales):
+❌ **Incorrect** (no quotes on special values):
 ```yaml
-message: &aHola: mundo
+message: &aHello: world
 ```
 
-✅ **Correcto**:
+✅ **Correct**:
 ```yaml
-message: "&aHola: mundo"
+message: "&aHello: world"
 ```
 
-## Contribuir Traducciones
+## Contributing Translations
 
-Si has creado una traducción de calidad y quieres compartirla:
+If you've created a quality translation and want to share it:
 
-1. Verifica que todos los mensajes estén traducidos
-2. Prueba el archivo en un servidor
-3. Compártelo con la comunidad de PathFinder
+1. Verify all messages are translated
+2. Test the file on a server
+3. Share it with the PathFinder community
 
-### Checklist de Traducción
+### Translation Checklist
 
-- [ ] Todos los mensajes traducidos
-- [ ] Placeholders preservados
-- [ ] Códigos de color funcionando
-- [ ] Probado en servidor
-- [ ] Sin errores YAML
-- [ ] Gramática correcta
+- [ ] All messages translated
+- [ ] Placeholders preserved
+- [ ] Color codes working
+- [ ] Tested on server
+- [ ] No YAML errors
+- [ ] Correct grammar
 
-## Comandos Relacionados
+## Related Commands
 
 ```
-/path lang <idioma>        # Cambiar idioma
-/path language <idioma>    # Alias
-/path reload               # Recargar archivos de idioma
+/path lang <language>        # Change language
+/path language <language>    # Alias
+/path reload                 # Reload language files
 ```
 
-## Solución de Problemas
+## Troubleshooting
 
-### El idioma no cambia
-1. Verifica que el archivo existe en `languages/`
-2. Confirma el nombre correcto (sin `.yml` en el comando)
-3. Usa `/path reload`
-4. Revisa los logs del servidor
+### Language doesn't change
+1. Verify the file exists in `languages/`
+2. Confirm correct name (without `.yml` in command)
+3. Use `/path reload`
+4. Check server logs
 
-### Caracteres extraños
-- Asegúrate de guardar el archivo en **UTF-8**
-- Usa comillas para caracteres especiales: `"Olá, mundo!"`
+### Strange characters
+- Make sure to save the file in **UTF-8**
+- Use quotes for special characters: `"Hello, world!"`
 
-### El plugin no carga después de editar
-- Valida tu YAML en línea
-- Verifica la indentación (usa espacios, no tabulaciones)
-- Revisa los logs para mensajes de error específicos
-- Restaura el archivo original si es necesario
+### Plugin doesn't load after editing
+- Validate your YAML online
+- Check indentation (use spaces, not tabs)
+- Review logs for specific error messages
+- Restore original file if necessary
 
 ---
 
-**Siguiente**: [[Permisos](https://claude.ai/chat/Permissions)](Permissions)
+**Next**: [Permissions](https://github.com/GabichiGG-DEV/PathFinder/wiki/Permissions)
