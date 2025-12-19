@@ -1,8 +1,8 @@
-# ⚙️ Configuración
+# ⚙️ Configuration
 
-PathFinder es altamente personalizable a través del archivo `config.yml` ubicado en `plugins/PathFinder/`.
+PathFinder is highly customizable through the `config.yml` file located in `plugins/PathFinder/`.
 
-## Archivo config.yml Completo
+## Complete config.yml File
 
 ```yaml
 # PathfinderGPS Configuration File
@@ -76,7 +76,7 @@ distances:
 default_language: "en"
 ```
 
-## Secciones Detalladas
+## Detailed Sections
 
 ### 🎯 Waypoints
 
@@ -85,20 +85,20 @@ waypoints:
   max_waypoints: 30
 ```
 
-**Descripción**: Número máximo de waypoints que se pueden crear por ruta.
+**Description**: Maximum number of waypoints that can be created per route.
 
-**Valores recomendados**:
-- Mínimo: 10
-- Por defecto: 30
-- Máximo recomendado: 100
+**Recommended values**:
+- Minimum: 10
+- Default: 30
+- Recommended maximum: 100
 
-**⚠️ Nota**: Valores muy altos (200+) pueden afectar el rendimiento del jugador.
+**⚠️ Note**: Very high values (200+) may affect player performance.
 
 ---
 
-### ✨ Partículas
+### ✨ Particles
 
-#### Tipos de Partículas
+#### Particle Types
 
 ```yaml
 particles:
@@ -108,21 +108,21 @@ particles:
   particle_density: 3
 ```
 
-**waypoint_particle**: Partícula usada para marcar waypoints.
+**waypoint_particle**: Particle used to mark waypoints.
 
-**session_line_particle**: Partícula de las líneas durante la creación de rutas.
+**session_line_particle**: Particle for lines during route creation.
 
-**navigation_line_particle**: Partícula de las líneas durante la navegación.
+**navigation_line_particle**: Particle for lines during navigation.
 
-**particle_density**: Densidad de partículas (1-10). Mayor valor = más partículas.
+**particle_density**: Particle density (1-10). Higher value = more particles.
 
-#### Partículas Disponibles
+#### Available Particles
 
-**Con Soporte de Color** (recomendadas):
+**With Color Support** (recommended):
 - `DUST`
 - `DUST_COLOR_TRANSITION`
 
-**Sin Soporte de Color** (usan apariencia por defecto):
+**Without Color Support** (use default appearance):
 - `FLAME`
 - `HEART`
 - `VILLAGER_HAPPY`
@@ -132,11 +132,11 @@ particles:
 - `FIREWORK`
 - `CLOUD`
 
-[[Lista completa de partículas](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
+[Complete particle list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
 
-#### Ejemplos de Configuración
+#### Configuration Examples
 
-**Efecto de Fuego**:
+**Fire Effect**:
 ```yaml
 particles:
   waypoint_particle: "FLAME"
@@ -144,7 +144,7 @@ particles:
   navigation_line_particle: "FLAME"
 ```
 
-**Efecto Mágico**:
+**Magic Effect**:
 ```yaml
 particles:
   waypoint_particle: "ENCHANTED_HIT"
@@ -154,7 +154,7 @@ particles:
 
 ---
 
-### 🔊 Sonidos
+### 🔊 Sounds
 
 ```yaml
 sounds:
@@ -163,88 +163,88 @@ sounds:
   waypoint_sound_pitch: 1.0
 ```
 
-**waypoint_sound**: Sonido que se reproduce al marcar un waypoint.
+**waypoint_sound**: Sound played when marking a waypoint.
 
-**waypoint_sound_volume**: Volumen del sonido (0.0 - 2.0).
+**waypoint_sound_volume**: Sound volume (0.0 - 2.0).
 
-**waypoint_sound_pitch**: Tono del sonido (0.5 - 2.0).
+**waypoint_sound_pitch**: Sound pitch (0.5 - 2.0).
 
-#### Sonidos Populares
+#### Popular Sounds
 
 ```yaml
-# Sonido de campana
+# Bell sound
 waypoint_sound: "BLOCK_NOTE_BLOCK_BELL"
 
-# Sonido de éxito
+# Success sound
 waypoint_sound: "ENTITY_PLAYER_LEVELUP"
 
-# Sonido de click
+# Click sound
 waypoint_sound: "UI_BUTTON_CLICK"
 
-# Sonido de portal
+# Portal sound
 waypoint_sound: "BLOCK_PORTAL_TRIGGER"
 ```
 
-[[Lista completa de sonidos](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
+[Complete sound list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
 
 ---
 
-### 🎨 Colores
+### 🎨 Colors
 
 ```yaml
 colors:
   distance_colors:
-    close: [255, 85, 85]      # Rojo
-    medium: [255, 255, 85]    # Amarillo
-    far: [85, 255, 85]        # Verde
-    very_far: [85, 85, 255]   # Azul
+    close: [255, 85, 85]      # Red
+    medium: [255, 255, 85]    # Yellow
+    far: [85, 255, 85]        # Green
+    very_far: [85, 85, 255]   # Blue
 ```
 
-**Formato**: `[R, G, B]` donde cada valor es 0-255.
+**Format**: `[R, G, B]` where each value is 0-255.
 
-**⚠️ Importante**: Los colores solo funcionan con partículas `DUST` y `DUST_COLOR_TRANSITION`.
+**⚠️ Important**: Colors only work with `DUST` and `DUST_COLOR_TRANSITION` particles.
 
-#### Ejemplos de Colores
+#### Color Examples
 
-**Rojo**: `[255, 0, 0]`  
-**Verde**: `[0, 255, 0]`  
-**Azul**: `[0, 0, 255]`  
-**Blanco**: `[255, 255, 255]`  
-**Negro**: `[0, 0, 0]`  
-**Morado**: `[128, 0, 128]`  
-**Naranja**: `[255, 165, 0]`  
-**Rosa**: `[255, 192, 203]`  
+**Red**: `[255, 0, 0]`  
+**Green**: `[0, 255, 0]`  
+**Blue**: `[0, 0, 255]`  
+**White**: `[255, 255, 255]`  
+**Black**: `[0, 0, 0]`  
+**Purple**: `[128, 0, 128]`  
+**Orange**: `[255, 165, 0]`  
+**Pink**: `[255, 192, 203]`  
 **Cyan**: `[0, 255, 255]`
 
-#### Esquemas de Color Personalizados
+#### Custom Color Schemes
 
-**Tema Fuego**:
+**Fire Theme**:
 ```yaml
-close: [255, 0, 0]        # Rojo brillante
-medium: [255, 100, 0]     # Naranja
-far: [255, 200, 0]        # Amarillo
-very_far: [255, 255, 100] # Amarillo claro
+close: [255, 0, 0]        # Bright red
+medium: [255, 100, 0]     # Orange
+far: [255, 200, 0]        # Yellow
+very_far: [255, 255, 100] # Light yellow
 ```
 
-**Tema Océano**:
+**Ocean Theme**:
 ```yaml
-close: [0, 100, 255]      # Azul claro
-medium: [0, 150, 255]     # Azul medio
-far: [0, 200, 255]        # Azul cyan
-very_far: [100, 255, 255] # Cyan claro
+close: [0, 100, 255]      # Light blue
+medium: [0, 150, 255]     # Medium blue
+far: [0, 200, 255]        # Cyan blue
+very_far: [100, 255, 255] # Light cyan
 ```
 
-**Tema Noche**:
+**Night Theme**:
 ```yaml
-close: [100, 0, 255]      # Morado
-medium: [150, 0, 200]     # Morado oscuro
-far: [50, 0, 100]         # Morado muy oscuro
-very_far: [200, 200, 255] # Azul claro
+close: [100, 0, 255]      # Purple
+medium: [150, 0, 200]     # Dark purple
+far: [50, 0, 100]         # Very dark purple
+very_far: [200, 200, 255] # Light blue
 ```
 
 ---
 
-### 📏 Distancias
+### 📏 Distances
 
 ```yaml
 distances:
@@ -253,24 +253,24 @@ distances:
   far: 30.0
 ```
 
-**Descripción**: Define los umbrales de distancia (en bloques) para cambiar el color de las partículas.
+**Description**: Defines distance thresholds (in blocks) to change particle color.
 
-**Cómo funciona**:
-- 0 - 5 bloques → Color `close`
-- 5 - 15 bloques → Color `medium`
-- 15 - 30 bloques → Color `far`
-- 30+ bloques → Color `very_far`
+**How it works**:
+- 0 - 5 blocks → `close` color
+- 5 - 15 blocks → `medium` color
+- 15 - 30 blocks → `far` color
+- 30+ blocks → `very_far` color
 
-#### Ajustes Sugeridos
+#### Suggested Adjustments
 
-**Distancias Cortas** (edificios pequeños):
+**Short Distances** (small buildings):
 ```yaml
 close: 3.0
 medium: 8.0
 far: 15.0
 ```
 
-**Distancias Largas** (mundos grandes):
+**Long Distances** (large worlds):
 ```yaml
 close: 10.0
 medium: 30.0
@@ -279,38 +279,38 @@ far: 60.0
 
 ---
 
-### 🌐 Idioma
+### 🌐 Language
 
 ```yaml
 default_language: "en"
 ```
 
-**Opciones disponibles**:
+**Available options**:
 - `en` - English
 - `es` - Español
 - `pt` - Português
 - `fr` - Français
 - `it` - Italiano
 
-También puedes crear tu propio archivo de idioma personalizado.
+You can also create your own custom language file.
 
 ---
 
-## Aplicar Cambios
+## Apply Changes
 
-Después de modificar `config.yml`, usa:
+After modifying `config.yml`, use:
 
 ```
 /path reload
 ```
 
-Esto recargará la configuración sin necesidad de reiniciar el servidor.
+This will reload the configuration without needing to restart the server.
 
 ---
 
-## Configuraciones Preestablecidas
+## Preset Configurations
 
-### Configuración Mínima (Rendimiento)
+### Minimal Configuration (Performance)
 
 ```yaml
 waypoints:
@@ -323,7 +323,7 @@ particles:
   particle_density: 2
 ```
 
-### Configuración Máxima (Visual)
+### Maximum Configuration (Visual)
 
 ```yaml
 waypoints:
@@ -336,7 +336,7 @@ particles:
   particle_density: 7
 ```
 
-### Configuración Fuego
+### Fire Configuration
 
 ```yaml
 particles:
@@ -350,7 +350,7 @@ sounds:
   waypoint_sound_volume: 0.8
 ```
 
-### Configuración Mágica
+### Magic Configuration
 
 ```yaml
 particles:
@@ -366,23 +366,23 @@ sounds:
 
 ---
 
-## Solución de Problemas
+## Troubleshooting
 
-### Los colores no cambian
-- Verifica que estés usando `DUST` o `DUST_COLOR_TRANSITION`
-- Confirma el formato RGB: `[R, G, B]`
-- Usa `/path reload` después de cambios
+### Colors don't change
+- Verify you're using `DUST` or `DUST_COLOR_TRANSITION`
+- Confirm RGB format: `[R, G, B]`
+- Use `/path reload` after changes
 
-### Demasiadas/Pocas partículas
-- Ajusta `particle_density` (1-10)
-- Valores bajos (1-3): Menos partículas
-- Valores altos (7-10): Más partículas
+### Too many/few particles
+- Adjust `particle_density` (1-10)
+- Low values (1-3): Fewer particles
+- High values (7-10): More particles
 
-### No se escucha el sonido
-- Verifica que el nombre del sonido sea correcto
-- Ajusta `waypoint_sound_volume` (prueba con 2.0)
-- Confirma que los sonidos estén habilitados en tu cliente
+### No sound is heard
+- Verify the sound name is correct
+- Adjust `waypoint_sound_volume` (try 2.0)
+- Confirm sounds are enabled in your client
 
 ---
 
-**Siguiente**: [[Idiomas](https://claude.ai/chat/Languages)](Languages)
+**Next**: [Languages](https://github.com/GabichiGG-DEV/PathFinder/wiki/Languages)
