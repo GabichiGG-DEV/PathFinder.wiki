@@ -1,460 +1,453 @@
-# ❓ Preguntas Frecuentes (FAQ)
+# ❓ Frequently Asked Questions (FAQ)
 
 ## General
 
-### ¿Qué es PathFinder GPS?
+### What is PathFinder GPS?
 
-PathFinder GPS es un plugin de navegación para servidores Minecraft que permite crear destinos y rutas visuales usando partículas para guiar a los jugadores por tu mundo.
+PathFinder GPS is a navigation plugin for Minecraft servers that allows you to create destinations and visual routes using particles to guide players through your world.
 
-### ¿En qué versiones de Minecraft funciona?
+### What Minecraft versions does it work on?
 
-PathFinder está diseñado para servidores Spigot y Paper. Consulta la documentación de tu versión específica para compatibilidad.
+PathFinder is designed for Spigot and Paper servers. Check the documentation for your specific version for compatibility.
 
-### ¿Es compatible con Bukkit/Spigot/Paper?
+### Is it compatible with Bukkit/Spigot/Paper?
 
-Sí, PathFinder funciona en:
+Yes, PathFinder works on:
 - ✅ Spigot
-- ✅ Paper (recomendado)
+- ✅ Paper (recommended)
 - ✅ Purpur
-- ❓ Bukkit vanilla (puede funcionar, pero no está oficialmente soportado)
+- ❓ Vanilla Bukkit (may work, but not officially supported)
 
-### ¿Afecta el rendimiento del servidor?
+### Does it affect server performance?
 
-PathFinder está optimizado para minimizar el impacto:
-- Las partículas se generan solo para jugadores activos
-- Puedes ajustar `particle_density` para controlar el rendimiento
-- Limitar waypoints por ruta ayuda al rendimiento
+PathFinder is optimized to minimize impact:
+- Particles are generated only for active players
+- You can adjust `particle_density` to control performance
+- Limiting waypoints per route helps performance
 
 ---
 
-## Instalación y Configuración
+## Installation and Configuration
 
-### ¿Cómo instalo PathFinder?
+### How do I install PathFinder?
 
-1. Descarga el archivo `.jar`
-2. Colócalo en `plugins/`
-3. Reinicia el servidor
-4. Configura en `config.yml` (opcional)
+1. Download the `.jar` file
+2. Place it in `plugins/`
+3. Restart the server
+4. Configure in `config.yml` (optional)
 
-[[Ver guía completa de instalación](https://claude.ai/chat/Installation)](Installation)
+[[See complete installation guide](https://claude.ai/wiki/Installation)](../../wiki/Installation)
 
-### ¿Dónde está el archivo de configuración?
+### Where is the configuration file?
 
-En `plugins/PathFinder/config.yml`
+In `plugins/PathFinder/config.yml`
 
-### Los cambios en config.yml no se aplican
+### Changes in config.yml are not applied
 
-Después de editar `config.yml`, usa:
+After editing `config.yml`, use:
 ```
 /path reload
 ```
 
-### ¿Puedo cambiar el idioma del plugin?
+### Can I change the plugin language?
 
-Sí, PathFinder soporta 5 idiomas:
+Yes, PathFinder supports 5 languages:
 ```
-/path lang es    # Español
-/path lang en    # Inglés
-/path lang pt    # Portugués
-/path lang fr    # Francés
-/path lang it    # Italiano
+/path lang en    # English
+/path lang es    # Spanish
+/path lang pt    # Portuguese
+/path lang fr    # French
+/path lang it    # Italian
 ```
 
-[[Ver guía de idiomas](https://claude.ai/chat/Languages)](Languages)
+[[See languages guide](https://claude.ai/wiki/Languages)](../../wiki/Languages)
 
 ---
 
-## Creación de Destinos
+## Creating Destinations
 
-### ¿Cómo creo un destino?
-
-```
-/path set              # Obtener herramienta
-[Click derecho]        # Marcar ubicación
-/path create Spawn     # Crear destino
-```
-
-[[Ver guía completa](https://claude.ai/chat/Creating-Destinations)](Creating-Destinations)
-
-### ¿Puedo crear destinos sin rutas?
-
-Sí, los destinos funcionan sin rutas. PathFinder generará una línea recta automáticamente.
-
-### ¿Cuántos destinos puedo crear?
-
-No hay límite establecido. Puedes crear tantos como necesites.
-
-### ¿Los destinos funcionan en todos los mundos?
-
-Sí, pero solo puedes navegar a destinos del mismo mundo donde te encuentras actualmente.
-
-### ¿Cómo elimino un destino?
+### How do I create a destination?
 
 ```
-/path delete <nombre>
+/path set              # Get tool
+[Right-click]          # Mark location
+/path create Spawn     # Create destination
 ```
 
-**Advertencia**: Esto eliminará el destino y todas sus rutas.
+[[See complete guide](https://claude.ai/wiki/Creating-Destinations)](../../wiki/Creating-Destinations)
+
+### Can I create destinations without routes?
+
+Yes, destinations work without routes. PathFinder will automatically generate a straight line.
+
+### How many destinations can I create?
+
+There is no set limit. You can create as many as you need.
+
+### Do destinations work in all worlds?
+
+Yes, but you can only navigate to destinations in the same world you are currently in.
+
+### How do I delete a destination?
+
+```
+/path delete <name>
+```
+
+**Warning**: This will delete the destination and all its routes.
 
 ---
 
-## Creación de Rutas
+## Creating Routes
 
-### ¿Por qué debo crear rutas?
+### Why should I create routes?
 
-Las rutas son opcionales pero útiles cuando:
-- El camino directo tiene obstáculos
-- Quieres mostrar un camino específico y seguro
-- Necesitas guiar por escaleras o túneles
+Routes are optional but useful when:
+- The direct path has obstacles
+- You want to show a specific safe path
+- You need to guide through stairs or tunnels
 
-### ¿Cuál es la dirección correcta para marcar waypoints?
+### What is the correct direction to mark waypoints?
 
-**De atrás hacia adelante**: Desde donde empieza la ruta hacia el destino.
+**From back to front**: From where the route starts towards the destination.
 
 ```
-✅ Correcto: [Inicio] → WP1 → WP2 → WP3 → [Destino]
+✅ Correct: [Start] → WP1 → WP2 → WP3 → [Destination]
 ```
 
-[[Ver guía detallada de rutas](https://claude.ai/chat/Creating-Routes)](Creating-Routes)
+[[See detailed routes guide](https://claude.ai/wiki/Creating-Routes)](../../wiki/Creating-Routes)
 
-### ¿Cuántos waypoints puedo usar?
+### How many waypoints can I use?
 
-Por defecto: 30 waypoints por ruta.
+Default: 30 waypoints per route.
 
-Puedes cambiar esto en `config.yml`:
+You can change this in `config.yml`:
 ```yaml
 waypoints:
   max_waypoints: 50
 ```
 
-### ¿Puedo tener múltiples rutas al mismo destino?
+### Can I have multiple routes to the same destination?
 
-¡Sí! Puedes crear diferentes rutas para el mismo destino (ejemplo: ruta_norte, ruta_sur).
+Yes! You can create different routes for the same destination (example: north_route, south_route).
 
-### Cometí un error al marcar waypoints, ¿cómo lo deshago?
+### I made a mistake marking waypoints, how do I undo it?
 
-Durante la sesión de creación:
+During the creation session:
 ```
 /path ways undo
 ```
 
-Si ya guardaste la ruta, deberás recrearla.
+If you already saved the route, you'll need to recreate it.
 
-### ¿Cómo visualizo una ruta sin navegarla?
+### How do I visualize a route without navigating it?
 
 ```
-/path ways <destino> view <nombre_ruta>
+/path ways <destination> view <route_name>
 ```
 
-Para detener la visualización:
+To stop visualization:
 ```
 /path ways stop
 ```
 
 ---
 
-## Navegación
+## Navigation
 
-### ¿Cómo inicio la navegación?
+### How do I start navigation?
 
 ```
-/path go <destino>
+/path go <destination>
 ```
 
-Esto usará la ruta más cercana a tu ubicación o una línea recta si no hay rutas.
+This will use the route closest to your location or a straight line if there are no routes.
 
-### ¿Cuáles son los modos de navegación?
+### What are the navigation modes?
 
-- **Follow**: Sigue la ruta con waypoints
-- **NoFollow**: Línea recta ignorando rutas
-- **Mix**: Línea recta al primer waypoint, luego sigue la ruta
+- **Follow**: Follows the route with waypoints
+- **NoFollow**: Straight line ignoring routes
+- **Mix**: Straight line to first waypoint, then follows the route
 
-[[Ver guía completa de navegación](https://claude.ai/chat/Navigation)](Navigation)
+[[See complete navigation guide](https://claude.ai/wiki/Navigation)](../../wiki/Navigation)
 
-### ¿Cómo detengo la navegación?
+### How do I stop navigation?
 
-La navegación se detiene automáticamente cuando:
-- Llegas al destino
-- Cambias de mundo
-- Te desconectas
+Navigation stops automatically when:
+- You reach the destination
+- You change worlds
+- You disconnect
 
-### ¿Por qué no puedo navegar a un destino?
+### Why can't I navigate to a destination?
 
-Posibles causas:
-- Estás en un mundo diferente al del destino
-- El destino no existe (verifica con `/path list`)
-- No tienes permiso `pathfinder.use`
+Possible causes:
+- You're in a different world than the destination
+- The destination doesn't exist (check with `/path list`)
+- You don't have `pathfinder.use` permission
 
-### ¿Puedo iniciar navegación para otro jugador?
+### Can I start navigation for another player?
 
-Sí, si tienes permiso `pathfinder.admin`:
+Yes, if you have `pathfinder.admin` permission:
 ```
-/path go <destino> follow <jugador>
+/path go <destination> follow <player>
 ```
 
 ---
 
-## Partículas y Visuales
+## Particles and Visuals
 
-### ¿Cómo cambio el color de las partículas?
+### How do I change particle colors?
 
-En `config.yml`:
+In `config.yml`:
 ```yaml
 colors:
   distance_colors:
-    close: [255, 0, 0]    # Rojo
-    medium: [0, 255, 0]   # Verde
-    far: [0, 0, 255]      # Azul
+    close: [255, 0, 0]    # Red
+    medium: [0, 255, 0]   # Green
+    far: [0, 0, 255]      # Blue
 ```
 
-**Nota**: Solo funciona con partículas `DUST`.
+**Note**: Only works with `DUST` particles.
 
-### ¿Puedo usar partículas diferentes?
+### Can I use different particles?
 
-Sí, en `config.yml`:
+Yes, in `config.yml`:
 ```yaml
 particles:
-  navigation_line_particle: "FLAME"  # Fuego
+  navigation_line_particle: "FLAME"  # Fire
 ```
 
-[[Lista de partículas disponibles](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
+[[List of available particles](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
 
-### Las partículas son demasiadas/muy pocas
+### There are too many/too few particles
 
-Ajusta la densidad:
+Adjust the density:
 ```yaml
 particles:
   particle_density: 5  # 1-10
 ```
 
-### ¿Por qué no veo partículas de color?
+### Why don't I see colored particles?
 
-Las partículas con color personalizado solo funcionan con:
+Particles with custom color only work with:
 - `DUST`
 - `DUST_COLOR_TRANSITION`
 
-Otras partículas como `FLAME`, `HEART`, etc. usan su apariencia por defecto.
+Other particles like `FLAME`, `HEART`, etc. use their default appearance.
 
 ---
 
-## Permisos
+## Permissions
 
-### ¿Qué permisos necesito para usar PathFinder?
+### What permissions do I need to use PathFinder?
 
-**Jugadores normales**:
-- `pathfinder.use` - Navegar
-- `pathfinder.list` - Ver destinos
+**Normal players**:
+- `pathfinder.use` - Navigate
+- `pathfinder.list` - View destinations
 
-**Administradores**:
-- `pathfinder.*` - Acceso completo
+**Administrators**:
+- `pathfinder.*` - Full access
 
-[[Ver guía completa de permisos](https://claude.ai/chat/Permissions)](Permissions)
+[[See complete permissions guide](https://claude.ai/wiki/Permissions)](../../wiki/Permissions)
 
-### Los jugadores no pueden usar comandos
+### Players can't use commands
 
-Verifica que tengan los permisos:
+Check that they have permissions:
 ```
-/lp user <jugador> permission check pathfinder.use
+/lp user <player> permission check pathfinder.use
 ```
 
-### ¿Los OPs tienen todos los permisos?
+### Do OPs have all permissions?
 
-Sí, por defecto los OPs tienen acceso completo.
+Yes, by default OPs have full access.
 
 ---
 
-## Integración
+## Integration
 
-### ¿Puedo usar PathFinder con otros plugins?
+### Can I use PathFinder with other plugins?
 
-¡Sí! PathFinder funciona con:
+Yes! PathFinder works with:
 - DeluxeMenus
 - Citizens (NPCs)
 - ChestCommands
 - MyCommand
-- Y muchos más
+- And many more
 
-Usa el placeholder `%player%`:
+Use the `%player%` placeholder:
 ```
 path go Spawn follow %player%
 ```
 
-[[Ver guía de integración](https://claude.ai/chat/Integration)](Integration)
+[[See integration guide](https://claude.ai/wiki/Integration)](../../wiki/Integration)
 
-### ¿Cómo creo un menú GUI para navegación?
+### How do I create a GUI menu for navigation?
 
-Usa plugins como DeluxeMenus o ChestCommands. Ejemplo:
+Use plugins like DeluxeMenus or ChestCommands. Example:
 ```yaml
 spawn_button:
   command: 'console: path go Spawn follow %player%'
 ```
 
-### ¿Puedo hacer que un NPC inicie navegación?
+### Can I make an NPC start navigation?
 
-Sí, con Citizens:
+Yes, with Citizens:
 ```
 /npc command add path go Spawn follow %player%
 ```
 
 ---
 
-## Solución de Problemas
+## Troubleshooting
 
-### El plugin no carga
+### The plugin doesn't load
 
-1. Verifica versión de servidor (Spigot/Paper)
-2. Revisa logs del servidor
-3. Confirma que el archivo `.jar` no está corrupto
-4. Intenta reinstalar
+1. Check server version (Spigot/Paper)
+2. Review server logs
+3. Confirm the `.jar` file is not corrupted
+4. Try reinstalling
 
-### Los comandos no funcionan
+### Commands don't work
 
-1. Verifica permisos: `/lp user <player> permission check pathfinder.use`
-2. Confirma que el plugin está activo: `/plugins`
-3. Prueba los alias: `/pf` o `/pathfinder`
+1. Check permissions: `/lp user <player> permission check pathfinder.use`
+2. Confirm the plugin is active: `/plugins`
+3. Try aliases: `/pf` or `/pathfinder`
 
-### Las rutas se ven mal
+### Routes look wrong
 
-Posibles causas:
-- Waypoints marcados en orden incorrecto (debe ser de atrás hacia adelante)
-- Demasiados/muy pocos waypoints
-- Densidad de partículas muy baja
+Possible causes:
+- Waypoints marked in wrong order (must be back to front)
+- Too many/too few waypoints
+- Particle density too low
 
-**Solución**: Recrea la ruta con el orden correcto.
+**Solution**: Recreate the route with the correct order.
 
-### Error al guardar ruta
+### Error saving route
 
-Verifica que:
-- El destino exista
-- Hayas marcado al menos 1 waypoint
-- Tengas permiso `pathfinder.create`
+Check that:
+- The destination exists
+- You've marked at least 1 waypoint
+- You have `pathfinder.create` permission
 
-### Caracteres extraños en mensajes
+### Strange characters in messages
 
-Guarda el archivo de idioma en **UTF-8**:
+Save the language file in **UTF-8**:
 ```yaml
-# En tu editor: Save with encoding → UTF-8
+# In your editor: Save with encoding → UTF-8
 ```
 
-### El archivo config.yml no carga
+### The config.yml file doesn't load
 
-El archivo YAML es sensible a formato:
-- Usa espacios, NO tabulaciones
-- Verifica indentación (2 espacios)
-- Valida en: [[YAML Lint](http://www.yamllint.com/)](http://www.yamllint.com/)
+YAML file is format-sensitive:
+- Use spaces, NOT tabs
+- Check indentation (2 spaces)
+- Validate at: [[YAML Lint](http://www.yamllint.com/)](http://www.yamllint.com/)
 
 ---
 
-## Rendimiento y Optimización
+## Performance and Optimization
 
-### ¿PathFinder causa lag?
+### Does PathFinder cause lag?
 
-Si está configurado correctamente, no. Tips para optimizar:
+If configured correctly, no. Tips to optimize:
 
-1. **Reduce densidad de partículas**:
+1. **Reduce particle density**:
 ```yaml
 particle_density: 2
 ```
 
-2. **Limita waypoints**:
+2. **Limit waypoints**:
 ```yaml
 max_waypoints: 30
 ```
 
-3. **Usa rutas estratégicamente** en lugar de líneas rectas muy largas
+3. **Use routes strategically** instead of very long straight lines
 
-### ¿Cuántos jugadores pueden navegar simultáneamente?
+### How many players can navigate simultaneously?
 
-Cientos de jugadores pueden navegar simultáneamente sin problemas significativos si el servidor tiene buenos recursos.
+Hundreds of players can navigate simultaneously without significant issues if the server has good resources.
 
-### ¿Es mejor usar Paper que Spigot?
+### Is Paper better than Spigot?
 
-Sí, Paper ofrece mejor rendimiento y optimizaciones que benefician a PathFinder.
+Yes, Paper offers better performance and optimizations that benefit PathFinder.
 
 ---
 
-## Características Avanzadas
+## Advanced Features
 
-### ¿Puedo ejecutar comandos desde la consola?
+### Can I execute commands from console?
 
-Sí, todos los comandos funcionan desde consola:
+Yes, all commands work from console:
 ```
 path go Spawn follow Steve
 path create Arena
 ```
 
-### ¿Hay una API para desarrolladores?
+### Is there an API for developers?
 
-Actualmente puedes ejecutar comandos programáticamente:
+Currently you can execute commands programmatically:
 ```java
 Bukkit.dispatchCommand(player, "path go Spawn");
 ```
 
-### ¿Soporta PlaceholderAPI?
+### Does it support PlaceholderAPI?
 
-PathFinder puede usar placeholders de otros plugins, pero actualmente no ofrece sus propios placeholders PAPI.
-
----
-
-## Contacto y Soporte
-
-### ¿Dónde reporto bugs?
-
-Reporta bugs en la página de issues del proyecto en GitHub o el canal de soporte correspondiente.
-
-### ¿Cómo sugiero nuevas características?
-
-Abre un issue de "Feature Request" en GitHub o contacta al desarrollador.
-
-### ¿Puedo contribuir traducciones?
-
-¡Sí! Crea tu archivo de idioma personalizado y compártelo con la comunidad.
-
-[[Ver guía de creación de idiomas](https://claude.ai/chat/Languages)](Languages)
+PathFinder can use placeholders from other plugins, but currently doesn't offer its own PAPI placeholders.
 
 ---
 
-## Tips y Trucos
+## Contact and Support
 
-### Mejores prácticas para nombrar destinos
+### Where do I report bugs?
 
-✅ Buenos nombres:
+Report bugs on the project's GitHub issues page or the corresponding support channel.
+
+### How do I suggest new features?
+
+Open a "Feature Request" issue on GitHub or contact the developer.
+
+### Can I contribute translations?
+
+Yes! Create your custom language file and share it with the community.
+
+[[See language creation guide](https://claude.ai/wiki/Languages)](../../wiki/Languages)
+
+---
+
+## Tips and Tricks
+
+### Best practices for naming destinations
+
+✅ Good names:
 - `Spawn`
-- `TiendaPrincipal`
-- `Arena_PvP`
+- `MainShop`
+- `PvP_Arena`
 
-❌ Evitar:
-- Nombres con espacios
-- Caracteres especiales
-- Nombres muy largos
+❌ Avoid:
+- Names with spaces
+- Special characters
+- Very long names
 
-### ¿Cuántos waypoints debería usar?
+### How many waypoints should I use?
 
-- **Zonas rectas**: 1 waypoint cada 10-20 bloques
-- **Zonas complejas**: Más waypoints frecuentes
-- **Promedio**: 5-15 waypoints por ruta
+- **Straight zones**: 1 waypoint every 10-20 blocks
+- **Complex zones**: More frequent waypoints
+- **Average**: 5-15 waypoints per route
 
-### Crea rutas desde múltiples puntos
+### Create routes from multiple points
 
-Para un destino popular como "Spawn", crea:
-- `ruta_norte` - Desde entrada norte
-- `ruta_sur` - Desde entrada sur
-- `ruta_mina` - Desde la mina
-- `ruta_rapida` - Camino más corto
+For a popular destination like "Spawn", create:
+- `north_route` - From north entrance
+- `south_route` - From south entrance
+- `mine_route` - From the mine
+- `fast_route` - Shortest path
 
-### Usa modo Mix para ahorro de tiempo
+### Use Mix mode for time saving
 
 ```
-/path go <destino> mix
+/path go <destination> mix
 ```
 
-Combina velocidad inicial (línea recta) con seguridad (ruta guiada).
+Combines initial speed (straight line) with safety (guided route).
 
 ---
-
-**¿No encontraste tu respuesta?** Consulta las otras páginas de la wiki:
-- [[Comandos Básicos](https://claude.ai/chat/Basic-Commands)](Basic-Commands)
-- [[Creación de Destinos](https://claude.ai/chat/Creating-Destinations)](Creating-Destinations)
-- [[Creación de Rutas](https://claude.ai/chat/Creating-Routes)](Creating-Routes)
-- [[Navegación](https://claude.ai/chat/Navigation)](Navigation)
-- [[Configuración](https://claude.ai/chat/Configuration)](Configuration)
