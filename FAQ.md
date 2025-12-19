@@ -36,7 +36,7 @@ PathFinder is optimized to minimize impact:
 3. Restart the server
 4. Configure in `config.yml` (optional)
 
-[[See complete installation guide](https://claude.ai/wiki/Installation)](../../wiki/Installation)
+[See complete installation guide](https://github.com/GabichiGG-DEV/PathFinder/wiki/Installation)
 
 ### Where is the configuration file?
 
@@ -60,7 +60,7 @@ Yes, PathFinder supports 5 languages:
 /path lang it    # Italian
 ```
 
-[[See languages guide](https://claude.ai/wiki/Languages)](../../wiki/Languages)
+[See languages guide](https://github.com/GabichiGG-DEV/PathFinder/wiki/Languages)
 
 ---
 
@@ -74,7 +74,7 @@ Yes, PathFinder supports 5 languages:
 /path create Spawn     # Create destination
 ```
 
-[[See complete guide](https://claude.ai/wiki/Creating-Destinations)](../../wiki/Creating-Destinations)
+[See complete guide](https://github.com/GabichiGG-DEV/PathFinder/wiki/Creating-Destinations)
 
 ### Can I create destinations without routes?
 
@@ -115,7 +115,7 @@ Routes are optional but useful when:
 ✅ Correct: [Start] → WP1 → WP2 → WP3 → [Destination]
 ```
 
-[[See detailed routes guide](https://claude.ai/wiki/Creating-Routes)](../../wiki/Creating-Routes)
+[See detailed routes guide](https://github.com/GabichiGG-DEV/PathFinder/wiki/Creating-Routes)
 
 ### How many waypoints can I use?
 
@@ -169,7 +169,7 @@ This will use the route closest to your location or a straight line if there are
 - **NoFollow**: Straight line ignoring routes
 - **Mix**: Straight line to first waypoint, then follows the route
 
-[[See complete navigation guide](https://claude.ai/wiki/Navigation)](../../wiki/Navigation)
+[See complete navigation guide](https://github.com/GabichiGG-DEV/PathFinder/wiki/Navigation)
 
 ### How do I stop navigation?
 
@@ -217,7 +217,7 @@ particles:
   navigation_line_particle: "FLAME"  # Fire
 ```
 
-[[List of available particles](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
+[List of available particles](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)(https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
 
 ### There are too many/too few particles
 
@@ -248,7 +248,7 @@ Other particles like `FLAME`, `HEART`, etc. use their default appearance.
 **Administrators**:
 - `pathfinder.*` - Full access
 
-[[See complete permissions guide](https://claude.ai/wiki/Permissions)](../../wiki/Permissions)
+[See complete permissions guide](https://github.com/GabichiGG-DEV/PathFinder/wiki/Permissions)
 
 ### Players can't use commands
 
@@ -279,7 +279,7 @@ Use the `%player%` placeholder:
 path go Spawn follow %player%
 ```
 
-[[See integration guide](https://claude.ai/wiki/Integration)](../../wiki/Integration)
+[See integration guide](https://github.com/GabichiGG-DEV/PathFinder/wiki/Integration-with-Other-Plugins)
 
 ### How do I create a GUI menu for navigation?
 
@@ -410,7 +410,7 @@ Open a "Feature Request" issue on GitHub or contact the developer.
 
 Yes! Create your custom language file and share it with the community.
 
-[[See language creation guide](https://claude.ai/wiki/Languages)](../../wiki/Languages)
+[See language creation guide](https://github.com/GabichiGG-DEV/PathFinder/wiki/Languages)
 
 ---
 
