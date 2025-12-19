@@ -1,197 +1,197 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🧭 Navegación</h1>
-<p>La navegación es el proceso de usar PathFinder para guiar a un jugador hasta un destino con líneas de partículas visuales.</p>
-<h2>Comando Principal</h2>
-<pre><code>/path go &lt;destino&gt; [modo] [jugador] [ruta_especifica]
+<!--StartFragment--><html><head></head><body><h1>🧭 Navigation</h1>
+<p>Navigation is the process of using PathFinder to guide a player to a destination with visual particle lines.</p>
+<h2>Main Command</h2>
+<pre><code>/path go &lt;destination&gt; [mode] [player] [specific_route]
 </code></pre>
-<h2>Modos de Navegación</h2>
-<p>PathFinder ofrece tres modos diferentes de navegación:</p>
-<h3>1. Follow (Seguir Ruta)</h3>
-<pre><code>/path go &lt;destino&gt;
-/path go &lt;destino&gt; follow
+<h2>Navigation Modes</h2>
+<p>PathFinder offers three different navigation modes:</p>
+<h3>1. Follow (Follow Route)</h3>
+<pre><code>/path go &lt;destination&gt;
+/path go &lt;destination&gt; follow
 </code></pre>
-<p><strong>Comportamiento</strong>:</p>
+<p><strong>Behavior</strong>:</p>
 <ul>
-<li>Usa la ruta más cercana al jugador</li>
-<li>Si no hay rutas creadas, genera una línea recta al destino</li>
-<li>Sigue los waypoints marcados previamente</li>
+<li>Uses the route closest to the player</li>
+<li>If no routes are created, generates a straight line to the destination</li>
+<li>Follows previously marked waypoints</li>
 </ul>
-<p><strong>Ejemplo</strong>:</p>
+<p><strong>Example</strong>:</p>
 <pre><code>/path go Spawn
 /path go Spawn follow
 </code></pre>
-<h3>2. NoFollow (Línea Recta)</h3>
-<pre><code>/path go &lt;destino&gt; nofollow
+<h3>2. NoFollow (Straight Line)</h3>
+<pre><code>/path go &lt;destination&gt; nofollow
 </code></pre>
-<p><strong>Comportamiento</strong>:</p>
+<p><strong>Behavior</strong>:</p>
 <ul>
-<li>Ignora todas las rutas existentes</li>
-<li>Genera una línea recta directa al destino</li>
-<li>Útil cuando quieres el camino más corto sin importar obstáculos</li>
+<li>Ignores all existing routes</li>
+<li>Generates a direct straight line to the destination</li>
+<li>Useful when you want the shortest path regardless of obstacles</li>
 </ul>
-<p><strong>Ejemplo</strong>:</p>
+<p><strong>Example</strong>:</p>
 <pre><code>/path go Spawn nofollow
 </code></pre>
-<h3>3. Mix (Híbrido)</h3>
-<pre><code>/path go &lt;destino&gt; mix
+<h3>3. Mix (Hybrid)</h3>
+<pre><code>/path go &lt;destination&gt; mix
 </code></pre>
-<p><strong>Comportamiento</strong>:</p>
+<p><strong>Behavior</strong>:</p>
 <ul>
-<li>Muestra una línea recta hasta el <strong>primer waypoint</strong> (Waypoint 1) de la ruta más cercana</li>
-<li>Una vez que el jugador llega al Waypoint 1, sigue la ruta visual completa</li>
-<li>Combina velocidad inicial con navegación guiada</li>
+<li>Shows a straight line to the <strong>first waypoint</strong> (Waypoint 1) of the nearest route</li>
+<li>Once the player reaches Waypoint 1, follows the complete visual route</li>
+<li>Combines initial speed with guided navigation</li>
 </ul>
-<p><strong>Ejemplo</strong>:</p>
+<p><strong>Example</strong>:</p>
 <pre><code>/path go Spawn mix
 </code></pre>
-<h2>Forzar Ruta Específica</h2>
-<p>Puedes obligar al sistema a usar una ruta específica en lugar de la más cercana:</p>
-<h3>Follow con Ruta Específica</h3>
-<pre><code>/path go &lt;destino&gt; follow &lt;nombre_ruta&gt;
+<h2>Force Specific Route</h2>
+<p>You can force the system to use a specific route instead of the nearest one:</p>
+<h3>Follow with Specific Route</h3>
+<pre><code>/path go &lt;destination&gt; follow &lt;route_name&gt;
 </code></pre>
-<p><strong>Ejemplo</strong>:</p>
-<pre><code>/path go HUB follow ruta_norte
+<p><strong>Example</strong>:</p>
+<pre><code>/path go HUB follow north_route
 </code></pre>
-<p>Usa la ruta "ruta_norte" independientemente de la distancia.</p>
-<h3>Mix con Ruta Específica</h3>
-<pre><code>/path go &lt;destino&gt; mix &lt;nombre_ruta&gt;
+<p>Uses the "north_route" route regardless of distance.</p>
+<h3>Mix with Specific Route</h3>
+<pre><code>/path go &lt;destination&gt; mix &lt;route_name&gt;
 </code></pre>
-<p><strong>Ejemplo</strong>:</p>
-<pre><code>/path go HUB mix ruta_sur
+<p><strong>Example</strong>:</p>
+<pre><code>/path go HUB mix south_route
 </code></pre>
-<p>Línea recta al Waypoint 1 de "ruta_sur", luego sigue esa ruta.</p>
-<h2>Navegación para Otros Jugadores</h2>
-<p>Los administradores pueden iniciar navegación para otros jugadores:</p>
-<pre><code>/path go &lt;destino&gt; [modo] &lt;jugador&gt; [ruta]
+<p>Straight line to Waypoint 1 of "south_route", then follows that route.</p>
+<h2>Navigation for Other Players</h2>
+<p>Administrators can start navigation for other players:</p>
+<pre><code>/path go &lt;destination&gt; [mode] &lt;player&gt; [route]
 </code></pre>
-<h3>Ejemplos Prácticos</h3>
-<p><strong>Navegación básica para Steve07</strong>:</p>
+<h3>Practical Examples</h3>
+<p><strong>Basic navigation for Steve07</strong>:</p>
 <pre><code>/path go HUB Steve07
 </code></pre>
-<p><strong>Modo follow para Steve07</strong>:</p>
+<p><strong>Follow mode for Steve07</strong>:</p>
 <pre><code>/path go HUB follow Steve07
 </code></pre>
-<p><strong>Forzar ruta específica para Steve07</strong>:</p>
-<pre><code>/path go HUB follow Steve07 ruta_sur
+<p><strong>Force specific route for Steve07</strong>:</p>
+<pre><code>/path go HUB follow Steve07 south_route
 </code></pre>
-<p><strong>Modo nofollow para Steve07</strong>:</p>
+<p><strong>NoFollow mode for Steve07</strong>:</p>
 <pre><code>/path go HUB nofollow Steve07
 </code></pre>
-<p><strong>Modo mix para Steve07</strong>:</p>
+<p><strong>Mix mode for Steve07</strong>:</p>
 <pre><code>/path go HUB mix Steve07
 </code></pre>
-<p><strong>Mix con ruta específica para Steve07</strong>:</p>
-<pre><code>/path go HUB mix Steve07 ruta_norte
+<p><strong>Mix with specific route for Steve07</strong>:</p>
+<pre><code>/path go HUB mix Steve07 north_route
 </code></pre>
-<h2>Tabla de Comparación de Modos</h2>
+<h2>Mode Comparison Table</h2>
 
-Modo | Usa Rutas | Camino | Mejor Para
+Mode | Uses Routes | Path | Best For
 -- | -- | -- | --
-Follow | ✅ Sí | Sigue waypoints | Caminos complejos, seguridad
-NoFollow | ❌ No | Línea recta | Distancias cortas, sin obstáculos
-Mix | ⚡ Híbrido | Recta → Waypoints | Ahorro tiempo + seguridad
+Follow | ✅ Yes | Follows waypoints | Complex paths, safety
+NoFollow | ❌ No | Straight line | Short distances, no obstacles
+Mix | ⚡ Hybrid | Straight → Waypoints | Time saving + safety
 
 
-<h2>Detener Navegación</h2>
-<p>Actualmente, la navegación se detiene automáticamente cuando:</p>
+<h2>Stop Navigation</h2>
+<p>Currently, navigation stops automatically when:</p>
 <ul>
-<li>El jugador llega al destino</li>
-<li>El jugador cambia de mundo</li>
-<li>El jugador se desconecta</li>
+<li>The player reaches the destination</li>
+<li>The player changes worlds</li>
+<li>The player disconnects</li>
 </ul>
-<h2>Características del Sistema de Navegación</h2>
-<h3>Selección Automática</h3>
-<p>Si no especificas una ruta, PathFinder selecciona automáticamente la más cercana a la posición del jugador.</p>
-<h3>Colores por Distancia</h3>
-<p>Las partículas cambian de color según la distancia al destino (configurable):</p>
+<h2>Navigation System Features</h2>
+<h3>Automatic Selection</h3>
+<p>If you don't specify a route, PathFinder automatically selects the one closest to the player's position.</p>
+<h3>Colors by Distance</h3>
+<p>Particles change color based on distance to destination (configurable):</p>
 <ul>
-<li>🔴 <strong>Rojo</strong>: Muy cerca (0-5 bloques)</li>
-<li>🟡 <strong>Amarillo</strong>: Cerca (5-15 bloques)</li>
-<li>🟢 <strong>Verde</strong>: Lejos (15-30 bloques)</li>
-<li>🔵 <strong>Azul</strong>: Muy lejos (30+ bloques)</li>
+<li>🔴 <strong>Red</strong>: Very close (0-5 blocks)</li>
+<li>🟡 <strong>Yellow</strong>: Close (5-15 blocks)</li>
+<li>🟢 <strong>Green</strong>: Far (15-30 blocks)</li>
+<li>🔵 <strong>Blue</strong>: Very far (30+ blocks)</li>
 </ul>
-<h3>Multi-Mundo</h3>
-<p>Solo puedes navegar a destinos en el <strong>mismo mundo</strong> donde te encuentras.</p>
-<h2>Uso desde Consola</h2>
-<p>Todos los comandos de navegación pueden ejecutarse desde la consola del servidor:</p>
+<h3>Multi-World</h3>
+<p>You can only navigate to destinations in the <strong>same world</strong> you're in.</p>
+<h2>Console Usage</h2>
+<p>All navigation commands can be executed from the server console:</p>
 <pre><code>path go Spawn follow Steve07
 path go Arena nofollow Alex
-path go HUB mix Steve07 ruta_norte
+path go HUB mix Steve07 north_route
 </code></pre>
-<h2>Ejemplos de Casos de Uso</h2>
-<h3>Servidor de Supervivencia</h3>
-<p><strong>Jugador nuevo que busca Spawn</strong>:</p>
+<h2>Use Case Examples</h2>
+<h3>Survival Server</h3>
+<p><strong>New player looking for Spawn</strong>:</p>
 <pre><code>/path go Spawn follow
 </code></pre>
-<p>Le mostrará el camino seguro marcado por los admins.</p>
-<p><strong>Jugador experto que quiere ir directo</strong>:</p>
+<p>Will show them the safe path marked by admins.</p>
+<p><strong>Experienced player who wants to go direct</strong>:</p>
 <pre><code>/path go Spawn nofollow
 </code></pre>
-<p>Línea recta sin importar obstáculos.</p>
-<h3>Servidor PvP</h3>
-<p><strong>Jugador va a Arena desde lobby</strong>:</p>
+<p>Straight line regardless of obstacles.</p>
+<h3>PvP Server</h3>
+<p><strong>Player goes to Arena from lobby</strong>:</p>
 <pre><code>/path go Arena1 mix
 </code></pre>
-<p>Rápidamente llega al primer waypoint, luego sigue la ruta guiada.</p>
-<h3>Sistema de Teleport Customizado</h3>
-<p><strong>Admin crea menú con comandos</strong>:</p>
+<p>Quickly reaches the first waypoint, then follows the guided route.</p>
+<h3>Custom Teleport System</h3>
+<p><strong>Admin creates menu with commands</strong>:</p>
 <pre><code>/path go HUB follow %player%
-/path go TiendaPrincipal mix %player% acceso_principal
+/path go MainShop mix %player% main_access
 </code></pre>
-<h2>Integración con Otros Plugins</h2>
-<p>PathFinder soporta el placeholder <code>%player%</code> para integrarse con plugins como:</p>
+<h2>Integration with Other Plugins</h2>
+<p>PathFinder supports the <code>%player%</code> placeholder to integrate with plugins like:</p>
 <ul>
 <li>CommandPanels</li>
 <li>DeluxeMenus</li>
 <li>CustomCommands</li>
 <li>Citizens (NPCs)</li>
 </ul>
-<p><strong>Ejemplo con NPC</strong>:</p>
+<p><strong>Example with NPC</strong>:</p>
 <pre><code class="language-yaml">Commands:
   - path go Spawn follow %player%
-  - path go Tienda mix %player% desde_spawn
+  - path go Shop mix %player% from_spawn
 </code></pre>
-<h2>Permisos Necesarios</h2>
+<h2>Required Permissions</h2>
 <ul>
-<li><strong>Navegación básica</strong>: <code>pathfinder.use</code></li>
-<li><strong>Iniciar navegación para otros</strong>: <code>pathfinder.admin</code></li>
+<li><strong>Basic navigation</strong>: <code>pathfinder.use</code></li>
+<li><strong>Start navigation for others</strong>: <code>pathfinder.admin</code></li>
 </ul>
-<h2>Consejos y Trucos</h2>
-<h3>1. Elige el Modo Correcto</h3>
+<h2>Tips and Tricks</h2>
+<h3>1. Choose the Right Mode</h3>
 <ul>
-<li>Usa <strong>follow</strong> en zonas peligrosas o complejas</li>
-<li>Usa <strong>nofollow</strong> para distancias cortas sin obstáculos</li>
-<li>Usa <strong>mix</strong> para balance entre rapidez y seguridad</li>
+<li>Use <strong>follow</strong> in dangerous or complex zones</li>
+<li>Use <strong>nofollow</strong> for short distances without obstacles</li>
+<li>Use <strong>mix</strong> for balance between speed and safety</li>
 </ul>
-<h3>2. Crea Múltiples Rutas</h3>
-<p>Tener rutas desde diferentes puntos hace que la navegación sea más inteligente y útil.</p>
-<h3>3. Nombres de Rutas Descriptivos</h3>
-<pre><code>ruta_norte, ruta_sur, acceso_principal, camino_rapido
+<h3>2. Create Multiple Routes</h3>
+<p>Having routes from different points makes navigation smarter and more useful.</p>
+<h3>3. Descriptive Route Names</h3>
+<pre><code>north_route, south_route, main_access, fast_path
 </code></pre>
-<p>Facilita forzar rutas específicas cuando es necesario.</p>
-<h3>4. Prueba las Rutas</h3>
-<p>Después de crear una ruta, usa <code>/path go</code> para probarla desde diferentes puntos.</p>
-<h2>Solución de Problemas</h2>
-<h3>La navegación no funciona</h3>
+<p>Makes it easier to force specific routes when necessary.</p>
+<h3>4. Test Routes</h3>
+<p>After creating a route, use <code>/path go</code> to test it from different points.</p>
+<h2>Troubleshooting</h2>
+<h3>Navigation doesn't work</h3>
 <ul>
-<li>Verifica que estés en el mismo mundo que el destino</li>
-<li>Confirma que el destino existe con <code>/path list</code></li>
-<li>Asegúrate de tener permiso <code>pathfinder.use</code></li>
+<li>Verify you're in the same world as the destination</li>
+<li>Confirm the destination exists with <code>/path list</code></li>
+<li>Make sure you have <code>pathfinder.use</code> permission</li>
 </ul>
-<h3>Las partículas no se ven bien</h3>
+<h3>Particles don't look right</h3>
 <ul>
-<li>Ajusta la densidad en <code>config.yml</code></li>
-<li>Cambia el tipo de partícula</li>
-<li>Verifica que las partículas estén habilitadas en tu cliente</li>
+<li>Adjust density in <code>config.yml</code></li>
+<li>Change the particle type</li>
+<li>Verify particles are enabled in your client</li>
 </ul>
-<h3>La ruta elegida no es la correcta</h3>
+<h3>Wrong route is chosen</h3>
 <ul>
-<li>Usa forzado de ruta: <code>/path go &lt;destino&gt; follow &lt;ruta&gt;</code></li>
-<li>Revisa las distancias de las rutas con <code>/path list</code></li>
-<li>Considera crear una ruta más cercana al punto de inicio común</li>
+<li>Use route forcing: <code>/path go &lt;destination&gt; follow &lt;route&gt;</code></li>
+<li>Check route distances with <code>/path list</code></li>
+<li>Consider creating a route closer to the common starting point</li>
 </ul>
 <hr>
-<p><strong>Siguiente</strong>: <a href="https://claude.ai/chat/Configuration">Configuración</a></p></body></html><!--EndFragment-->
+<p><strong>Next</strong>: <a href="https://github.com/GabichiGG-DEV/PathFinder/wiki/Configuration">Configuration</a></p></body></html><!--EndFragment-->
 </body>
 </html>
