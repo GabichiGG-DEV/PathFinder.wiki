@@ -1,107 +1,107 @@
-# 📦 Instalación
+# 📦 Installation
 
-## Requisitos
+## Requirements
 
-- Servidor Minecraft (Spigot/Paper)
-- Java 8 o superior
-- Permisos de administrador en el servidor
+- Minecraft server (Spigot/Paper/Purpur)
+- Administrator permissions on the server
+- Tested on Minecraft Paper 1.21.8 - 1.21.10
 
-## Proceso de Instalación
+## Installation Process
 
-### 1. Descargar el Plugin
+### 1. Download the Plugin
 
-Descarga la última versión de PathFinder GPS desde la página de releases.
+Download the latest version of PathFinder GPS from the releases page.
 
-### 2. Instalar en el Servidor
+### 2. Install on Server
 
-1. Detén tu servidor Minecraft
-2. Copia el archivo `PathFinder.jar` a la carpeta `plugins/`
-3. Inicia el servidor
+1. Stop your Minecraft server
+2. Copy the `PathFinder.jar` file to the `plugins/` folder
+3. Start the server
 
-### 3. Verificar la Instalación
+### 3. Verify Installation
 
-Una vez iniciado el servidor, verifica que PathFinder se haya cargado correctamente:
+Once the server has started, verify that PathFinder loaded correctly:
 
 ```
 [Server] INFO PathFinder GPS has been enabled!
 ```
 
-## Estructura de Archivos
+## File Structure
 
-Después de la primera carga, PathFinder creará la siguiente estructura de carpetas:
+After the first load, PathFinder will create the following folder structure:
 
 ```
 plugins/
 └── PathFinder/
     ├── config.yml
     ├── languages/
-    │   ├── en.yml (Inglés)
-    │   ├── es.yml (Español)
-    │   ├── pt.yml (Portugués)
-    │   ├── fr.yml (Francés)
-    │   └── it.yml (Italiano)
+    │   ├── en.yml (English)
+    │   ├── es.yml (Spanish)
+    │   ├── pt.yml (Portuguese)
+    │   ├── fr.yml (French)
+    │   └── it.yml (Italian)
     └── data/
-        └── (archivos de destinos y rutas)
+        └── (destination and route files)
 ```
 
-## Configuración Inicial
+## Initial Configuration
 
-### Cambiar el Idioma
+### Change Language
 
-Por defecto, el plugin está en inglés. Para cambiar al español:
+By default, the plugin is in English. To change to Spanish:
 
-**Opción 1: En el juego (requiere reload)**
+**Option 1: In-game (requires reload)**
 ```
 /path lang es
 ```
 
-**Opción 2: Desde config.yml**
+**Option 2: From config.yml**
 ```yaml
 default_language: "es"
 ```
 
-Luego usa `/path reload` para aplicar los cambios.
+Then use `/path reload` to apply changes.
 
-### Verificar [Permisos](https://claude.ai/chat/Permissions)
+### Verify [Permissions](https://github.com/GabichiGG-DEV/PathFinder/wiki/Permissions)
 
-Asegúrate de que los administradores tengan los permisos necesarios. Por defecto, los OPs tienen todos los permisos.
+Make sure administrators have the necessary permissions. By default, OPs have all permissions.
 
-Para dar permisos a grupos específicos, consulta la página de [Permisos](Permissions).
+To give permissions to specific groups, check the [Permissions](https://github.com/GabichiGG-DEV/PathFinder/wiki/Permissions) page.
 
-## Primer Uso
+## First Use
 
-Una vez instalado, prueba estos comandos para familiarizarte:
+Once installed, try these commands to get familiar:
 
 ```
-/path help         - Ver ayuda
-/path set          - Obtener herramienta de destino
+/path help         - View help
+/path set          - Get destination tool
 ```
 
-## Actualización
+## Updating
 
-Para actualizar PathFinder a una nueva versión:
+To update PathFinder to a new version:
 
-1. Detén el servidor
-2. Haz una copia de seguridad de la carpeta `plugins/PathFinder/`
-3. Reemplaza el archivo `PathFinder.jar` con la nueva versión
-4. Inicia el servidor
+1. Stop the server
+2. Make a backup of the `plugins/PathFinder/` folder
+3. Replace the `PathFinder.jar` file with the new version
+4. Start the server
 
-**Nota**: Tus configuraciones y rutas se mantendrán intactas.
+**Note**: Your configurations and routes will remain intact.
 
-## Solución de Problemas
+## Troubleshooting
 
-### El plugin no carga
+### Plugin doesn't load
 
-- Verifica que estés usando una versión compatible de Spigot/Paper
-- Revisa la consola del servidor para mensajes de error
-- Asegúrate de que el archivo `.jar` no esté corrupto
+- Verify you're using a compatible version of Spigot/Paper/Purpur
+- Check the server console for error messages
+- Make sure the `.jar` file is not corrupted
 
-### Los comandos no funcionan
+### Commands don't work
 
-- Verifica que tengas los permisos necesarios
-- Usa `/path help` para ver los comandos disponibles
-- Revisa que el plugin esté habilitado con `/plugins`
+- Verify you have the necessary permissions
+- Use `/path help` to see available commands
+- Check that the plugin is enabled with `/plugins`
 
 ---
 
-**Siguiente**: [[Comandos Básicos](https://claude.ai/chat/Basic-Commands)](Basic-Commands)
+**Next**: [Basic Commands](https://github.com/GabichiGG-DEV/PathFinder/wiki/Basic-Commands)
