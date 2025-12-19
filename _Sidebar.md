@@ -1,24 +1,24 @@
 # 🧭 PathFinder GPS
 
-## 📚 Documentation
+##  Documentation
 
 ### Getting Started
-- [🏠 Home](Home)
-- [📦 Installation](Installation)
-- [📝 Basic Commands](Basic-Commands)
+- [ Home](Home)
+- [ Installation](Installation)
+- [ Basic Commands](Basic-Commands)
 
 ### Creating Content
-- [🎯 Creating Destinations](Creating-Destinations)
-- [🛤️ Creating Routes](Creating-Routes)
+- [ Creating Destinations](Creating-Destinations)
+- [ Creating Routes](Creating-Routes)
 
 ### Using PathFinder
-- [🧭 Navigation](Navigation)
-- [⚙️ Configuration](Configuration)
+- [ Navigation](Navigation)
+- [ Configuration](Configuration)
 
 ### Advanced
-- [🌐 Languages](Languages)
-- [🔐 Permissions](Permissions)
-- [🔗 Integration](Integration)
+- [ Languages](Languages)
+- [ Permissions](Permissions)
+- [ Integration](Integration)
 
 ### Help
-- [❓ FAQ](FAQ)
+- [ FAQ](FAQ)
