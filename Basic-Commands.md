@@ -1,158 +1,149 @@
-# 📝 Comandos Básicos
+# 📝 Basic Commands
 
-## Alias del Comando Principal
+## Main Command Aliases
 
-El comando principal `/path` tiene los siguientes alias para facilitar su uso:
-
+The main `/path` command has the following aliases for ease of use:
 - `/path`
 - `/pathfinder`
 - `/pf`
 
-Todos funcionan de la misma manera.
+All work the same way.
 
-## Comandos Esenciales
+## Essential Commands
 
-### Ayuda
-
+### Help
 ```
 /path help
 ```
-Muestra información de ayuda sobre los comandos del plugin.
+Shows help information about the plugin commands.
 
 ---
 
-### Obtener Herramienta de Destino
-
+### Get Destination Tool
 ```
 /path set
 ```
 
-**Descripción**: Otorga una Pala de Diamante que sirve como herramienta para marcar destinos.
+**Description**: Gives you a Diamond Shovel that serves as a tool to mark destinations.
 
-**Uso**:
-1. Ejecuta el comando
-2. Recibirás una Pala de Diamante
-3. Haz click derecho en cualquier bloque para marcar esa ubicación como destino
-4. Aparecerán partículas en el bloque marcado
+**Usage**:
+1. Execute the command
+2. You will receive a Diamond Shovel
+3. Right-click on any block to mark that location as a destination
+4. Particles will appear on the marked block
 
-**Permiso requerido**: `pathfinder.set`
+**Required permission**: `pathfinder.set`
 
 ---
 
-### Crear Destino
-
+### Create Destination
 ```
-/path create <nombre>
+/path create <name>
 ```
 
-**Descripción**: Crea un destino con el nombre especificado en la ubicación marcada previamente con `/path set`.
+**Description**: Creates a destination with the specified name at the location previously marked with `/path set`.
 
-**Ejemplo**:
+**Example**:
 ```
 /path create Spawn
-/path create TiendaPrincipal
-/path create Arena_PvP
+/path create MainShop
+/path create PvP_Arena
 ```
 
-**Permiso requerido**: `pathfinder.create`
+**Required permission**: `pathfinder.create`
 
-**Nota**: Debes haber marcado una ubicación con la herramienta antes de usar este comando.
+**Note**: You must have marked a location with the tool before using this command.
 
 ---
 
-### Listar Destinos
-
+### List Destinations
 ```
 /path list
 ```
 
-**Descripción**: Muestra una lista de todos los destinos creados en todos los mundos del servidor.
+**Description**: Shows a list of all destinations created in all server worlds.
 
-**Información mostrada**:
-- Nombre del destino
-- Mundo donde se encuentra
-- Coordenadas (X, Y, Z)
-- Número de rutas creadas
+**Information shown**:
+- Destination name
+- World where it's located
+- Coordinates (X, Y, Z)
+- Number of routes created
 
-**Permiso requerido**: `pathfinder.list`
+**Required permission**: `pathfinder.list`
 
 ---
 
-### Eliminar Destino
-
+### Delete Destination
 ```
-/path delete <destino>
-/path remove <destino>
+/path delete <destination>
+/path remove <destination>
 ```
 
-**Descripción**: Elimina un destino y todas sus rutas asociadas.
+**Description**: Deletes a destination and all its associated routes.
 
-**Ejemplo**:
+**Example**:
 ```
 /path delete Spawn
-/path remove TiendaPrincipal
+/path remove MainShop
 ```
 
-**Permiso requerido**: `pathfinder.delete`
+**Required permission**: `pathfinder.delete`
 
-**Advertencia**: Esta acción es permanente y eliminará todas las rutas creadas para ese destino.
+**Warning**: This action is permanent and will delete all routes created for that destination.
 
 ---
 
-### Cambiar Idioma
-
+### Change Language
 ```
-/path lang <idioma>
-/path language <idioma>
-```
-
-**Descripción**: Cambia el idioma del plugin.
-
-**Idiomas disponibles**:
-- `en` - Inglés
-- `es` - Español
-- `pt` - Portugués
-- `fr` - Francés
-- `it` - Italiano
-
-**Ejemplo**:
-```
-/path lang es
-/path language en
+/path lang <language>
+/path language <language>
 ```
 
-**Permiso requerido**: `pathfinder.admin`
+**Description**: Changes the plugin language.
+
+**Available languages**:
+- `en` - English
+- `es` - Spanish
+- `pt` - Portuguese
+- `fr` - French
+- `it` - Italian
+
+**Example**:
+```
+/path lang en
+/path language es
+```
+
+**Required permission**: `pathfinder.admin`
 
 ---
 
-### Recargar Configuración
-
+### Reload Configuration
 ```
 /path reload
 ```
 
-**Descripción**: Recarga todos los archivos de configuración del plugin sin necesidad de reiniciar el servidor.
+**Description**: Reloads all plugin configuration files without needing to restart the server.
 
-**Archivos recargados**:
+**Files reloaded**:
 - `config.yml`
-- Archivos de idioma (`languages/*.yml`)
-- Datos de destinos y rutas
+- Language files (`languages/*.yml`)
+- Destination and route data
 
-**Permiso requerido**: `pathfinder.admin`
+**Required permission**: `pathfinder.admin`
 
 ---
 
-## Comandos Avanzados
+## Advanced Commands
 
-Para comandos más avanzados, consulta estas páginas:
+For more advanced commands, check these pages:
+- [Creating Routes](https://github.com/GabichiGG-DEV/PathFinder/wiki/Creating-Routes)- Commands to create routes with waypoints
+- [Navigation](https://github.com/GabichiGG-DEV/PathFinder/wiki/Navigation)- Commands to use routes
+- [Permissions](https://github.com/GabichiGG-DEV/PathFinder/wiki/Permissions) - Complete list of permissions
 
-- **[[Creación de Rutas](https://claude.ai/chat/Creating-Routes)](Creating-Routes)** - Comandos para crear rutas con waypoints
-- **[[Navegación](https://claude.ai/chat/Navigation)](Navigation)** - Comandos para usar las rutas
-- **[[Permisos](https://claude.ai/chat/Permissions)](Permissions)** - Lista completa de permisos
+## Console Usage
 
-## Uso desde Consola
-
-Todos los comandos pueden ejecutarse desde la consola del servidor. Para comandos que requieren un jugador objetivo, añade el nombre del jugador al final:
+All commands can be executed from the server console. For commands that require a target player, add the player name at the end:
 
 ```
 path set Steve
@@ -162,4 +153,4 @@ path go HUB follow Steve
 
 ---
 
-**Siguiente**: [[Creación de Destinos](https://claude.ai/chat/Creating-Destinations)](Creating-Destinations)
+**Next**: [Creating Destinations](https://github.com/GabichiGG-DEV/PathFinder/wiki/Creating-Destinations)
