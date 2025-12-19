@@ -1,157 +1,157 @@
-# 🎯 Creación de Destinos
+# 🎯 Creating Destinations
 
-Los destinos son ubicaciones marcadas en tu mundo que los jugadores pueden usar para navegar. Esta guía te enseñará cómo crear y gestionar destinos.
+Destinations are marked locations in your world that players can use to navigate. This guide will teach you how to create and manage destinations.
 
-## ¿Qué es un Destino?
+## What is a Destination?
 
-Un destino es un punto de referencia en tu mundo de Minecraft que puede ser:
-- Spawn del servidor
-- Tiendas
-- Arenas PvP
-- Mazmorras
-- Ciudades
-- Cualquier ubicación importante
+A destination is a reference point in your Minecraft world that can be:
+- Server spawn
+- Shops
+- PvP arenas
+- Dungeons
+- Cities
+- Any important location
 
-## Proceso de Creación
+## Creation Process
 
-### Paso 1: Obtener la Herramienta
+### Step 1: Get the Tool
 
 ```
 /path set
 ```
 
-Recibirás una **Pala de Diamante** que funciona como herramienta GPS.
+You will receive a **Diamond Shovel** that works as a GPS tool.
 
-### Paso 2: Marcar la Ubicación
+### Step 2: Mark the Location
 
-1. Ve al lugar exacto donde quieres crear el destino
-2. Haz **click derecho** en un bloque con la Pala de Diamante
-3. Verás **partículas** aparecer en el bloque, confirmando que la ubicación fue marcada
-4. Las coordenadas quedan guardadas temporalmente
+1. Go to the exact place where you want to create the destination
+2. **Right-click** on a block with the Diamond Shovel
+3. You will see **particles** appear on the block, confirming the location was marked
+4. The coordinates are temporarily saved
 
-### Paso 3: Crear el Destino
+### Step 3: Create the Destination
 
 ```
-/path create <nombre>
+/path create <name>
 ```
 
-**Ejemplo**:
+**Example**:
 ```
 /path create Spawn
 ```
 
-¡Listo! Tu destino ha sido creado y guardado.
+Done! Your destination has been created and saved.
 
-## Consejos para Nombrar Destinos
+## Tips for Naming Destinations
 
-### ✅ Buenos Nombres
+### ✅ Good Names
 - `Spawn`
-- `TiendaPrincipal`
-- `Arena_PvP`
-- `Mina_Norte`
-- `Ciudad_Capital`
+- `MainShop`
+- `PvP_Arena`
+- `North_Mine`
+- `Capital_City`
 
-### ❌ Evita
-- Nombres con espacios: `Mi Tienda` (usa `MiTienda` o `Mi_Tienda`)
-- Nombres muy largos
-- Caracteres especiales: `#Spawn!`
+### ❌ Avoid
+- Names with spaces: `My Shop` (use `MyShop` or `My_Shop`)
+- Very long names
+- Special characters: `#Spawn!`
 
-## Gestión de Destinos
+## Destination Management
 
-### Ver Todos los Destinos
+### View All Destinations
 
 ```
 /path list
 ```
 
-Este comando muestra:
-- 📍 Nombre del destino
-- 🌍 Mundo
-- 📊 Coordenadas (X, Y, Z)
-- 🛤️ Número de rutas
+This command shows:
+- 📍 Destination name
+- 🌍 World
+- 📊 Coordinates (X, Y, Z)
+- 🛤️ Number of routes
 
-**Ejemplo de salida**:
+**Example output**:
 ```
-Destinos disponibles:
+Available destinations:
 ━━━━━━━━━━━━━━━━━━━━━━
 🎯 Spawn
-   Mundo: world
-   Coordenadas: 100, 64, -200
-   Rutas: 3
+   World: world
+   Coordinates: 100, 64, -200
+   Routes: 3
 
-🎯 TiendaPrincipal
-   Mundo: world
-   Coordenadas: 250, 70, 150
-   Rutas: 1
+🎯 MainShop
+   World: world
+   Coordinates: 250, 70, 150
+   Routes: 1
 ```
 
-### Eliminar un Destino
+### Delete a Destination
 
 ```
-/path delete <nombre>
+/path delete <name>
 ```
 
-**Ejemplo**:
+**Example**:
 ```
 /path delete Spawn
 ```
 
-**⚠️ Advertencia**: Esto eliminará el destino y **todas sus rutas** de forma permanente.
+**⚠️ Warning**: This will delete the destination and **all its routes** permanently.
 
-## Destinos Multi-Mundo
+## Multi-World Destinations
 
-PathFinder soporta múltiples mundos. Puedes crear destinos en:
+PathFinder supports multiple worlds. You can create destinations in:
 - `world` (Overworld)
 - `world_nether` (Nether)
 - `world_the_end` (The End)
-- Cualquier mundo personalizado
+- Any custom world
 
-### Importante sobre Multi-Mundo
+### Important about Multi-World
 
-- Solo puedes navegar a destinos del **mismo mundo** donde te encuentras
-- No puedes iniciar navegación de un mundo a otro
-- El comando `/path list` muestra destinos de todos los mundos
-- Cada mundo gestiona sus destinos independientemente
+- You can only navigate to destinations in the **same world** you're in
+- You cannot start navigation from one world to another
+- The `/path list` command shows destinations from all worlds
+- Each world manages its destinations independently
 
-## Casos de Uso
+## Use Cases
 
-### Servidor de Supervivencia
+### Survival Server
 ```
 /path create Spawn
-/path create TiendaComunal
-/path create GranjaPublica
-/path create MesaEncantar
+/path create CommunityShop
+/path create PublicFarm
+/path create EnchantingTable
 ```
 
-### Servidor PvP
+### PvP Server
 ```
 /path create Arena1
 /path create Arena2
-/path create LobbyPvP
-/path create TiendaArmas
+/path create PvPLobby
+/path create WeaponShop
 ```
 
-### Servidor Roleplay
+### Roleplay Server
 ```
-/path create PlazaCentral
-/path create Ayuntamiento
-/path create Puerto
-/path create Mercado
+/path create CentralSquare
+/path create CityHall
+/path create Harbor
+/path create Market
 ```
 
-## Mejores Prácticas
+## Best Practices
 
-1. **Ubicación Precisa**: Marca el destino exactamente donde quieres que lleguen los jugadores
-2. **Nombres Descriptivos**: Usa nombres que sean fáciles de recordar y escribir
-3. **Organización**: Mantén una convención de nombres consistente
-4. **Documentación**: Lleva un registro de tus destinos importantes
+1. **Precise Location**: Mark the destination exactly where you want players to arrive
+2. **Descriptive Names**: Use names that are easy to remember and type
+3. **Organization**: Maintain a consistent naming convention
+4. **Documentation**: Keep a record of your important destinations
 
-## Siguiente Paso
+## Next Step
 
-Una vez creados los destinos, puedes:
-- Crear **rutas personalizadas** con waypoints → [[Creación de Rutas](https://claude.ai/chat/Creating-Routes)](Creating-Routes)
-- Usar **navegación directa** sin rutas → [[Navegación](https://claude.ai/chat/Navigation)](Navigation)
+Once destinations are created, you can:
+- Create **custom routes** with waypoints → [Creating Routes](https://github.com/GabichiGG-DEV/PathFinder/wiki/Creating-Routes)
+- Use **direct navigation** without routes → [Navigation](https://github.com/GabichiGG-DEV/PathFinder/wiki/Navigation)
 
 ---
 
-**Siguiente**: [[Creación de Rutas](https://claude.ai/chat/Creating-Routes)](Creating-Routes)
+**Next**: [Creating Routes](https://github.com/GabichiGG-DEV/PathFinder/wiki/Creating-Routes)
