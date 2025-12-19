@@ -2,7 +2,7 @@
 
 Welcome to the official documentation for PathFinder GPS, the ultimate navigation plugin for Minecraft.
 
-## 📋 Table of Contents
+## Table of Contents
 
 - **[Home](https://claude.ai/wiki)** ← You are here
 - **[Installation](https://claude.ai/wiki/Installation)**
@@ -16,11 +16,11 @@ Welcome to the official documentation for PathFinder GPS, the ultimate navigatio
 - **[Integration with Other Plugins](https://claude.ai/wiki/Integration)**
 - **[FAQ](https://claude.ai/wiki/FAQ)**
 
-## 🎯 What is PathFinder GPS?
+##  What is PathFinder GPS?
 
 PathFinder GPS is a Minecraft plugin that allows players to create custom destinations and visual particle-guided routes to easily navigate through your server.
 
-## ✨ Main Features
+##  Main Features
 
 - 🗺️ **Destination Creation**: Mark important locations in your world
 - 🛤️ **Custom Routes**: Create visual paths with waypoints
@@ -30,7 +30,7 @@ PathFinder GPS is a Minecraft plugin that allows players to create custom destin
 - 🔧 **Highly Configurable**: Customize every aspect of the plugin
 - 🎮 **Easy to Use**: Intuitive command system
 
-## 🚀 Quick Start
+##  Quick Start
 
 1. Install the plugin on your server
 2. Use `/path set` to get the destination tool (Diamond Shovel)
@@ -38,13 +38,13 @@ PathFinder GPS is a Minecraft plugin that allows players to create custom destin
 4. Use `/path create <name>` to create the destination
 5. Done! Use `/path go <name>` to navigate
 
-## 🔗 Useful Links
+##  Useful Links
 
 - [[Installation Guide](https://claude.ai/wiki/Installation)](../../wiki/Installation)
 - [[Tutorial: Create Your First Route](https://claude.ai/wiki/Creating-Routes)](../../wiki/Creating-Routes)
 - [[Complete Command Reference](https://claude.ai/wiki/Basic-Commands)](../../wiki/Basic-Commands)
 
-## 📞 Support
+##  Support
 
 Need help? Check out our [[Frequently Asked Questions](https://claude.ai/wiki/FAQ)](../../wiki/FAQ) section or use the `/path help` command in-game.
 
