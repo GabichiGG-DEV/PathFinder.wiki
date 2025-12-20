@@ -18,7 +18,7 @@
 ### Advanced
 - [ Languages](Languages)
 - [ Permissions](Permissions)
-- [ Integration](Integration_with_other_plugins)
+- [ Integration](Integration-with-Other-Plugins)
 
 ### Help
 - [ FAQ](FAQ)
