@@ -4,17 +4,17 @@ Welcome to the official documentation for PathFinder GPS, the ultimate navigatio
 
 ## Table of Contents
 
-- **[Home](https://claude.ai/wiki)** ← You are here
-- **[Installation](https://claude.ai/wiki/Installation)**
-- **[Basic Commands](https://claude.ai/wiki/Basic-Commands)**
-- **[Creating Destinations](https://claude.ai/wiki/Creating-Destinations)**
-- **[Creating Routes](https://claude.ai/wiki/Creating-Routes)**
-- **[Navigation](https://claude.ai/wiki/Navigation)**
-- **[Configuration](https://claude.ai/wiki/Configuration)**
-- **[Languages](https://claude.ai/wiki/Languages)**
-- **[Permissions](https://claude.ai/wiki/Permissions)**
-- **[Integration with Other Plugins](https://claude.ai/wiki/Integration)**
-- **[FAQ](https://claude.ai/wiki/FAQ)**
+- **[Home](wiki)** ← You are here
+- **[Installation](Installation)**
+- **[Basic Commands](Basic-Commands)**
+- **[Creating Destinations](Creating-Destinations)**
+- **[Creating Routes](Creating-Routes)**
+- **[Navigation](Navigation)**
+- **[Configuration](Configuration)**
+- **[Languages](Languages)**
+- **[Permissions](Permissions)**
+- **[Integration with Other Plugins](Integration-with-Other-Plugins)**
+- **[FAQ](FAQ)**
 
 ##  What is PathFinder GPS?
 
