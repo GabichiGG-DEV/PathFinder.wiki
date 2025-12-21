@@ -2,6 +2,8 @@
 
 Routes are visual paths that guide players from their current location to a destination using waypoints (checkpoints).
 
+[Click here to watch the basic tutorial](https://www.youtube.com/watch?v=Nc2t7h-MOEg)
+
 ## Why Create Routes?
 
 Routes are useful when:
